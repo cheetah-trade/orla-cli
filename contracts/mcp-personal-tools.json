@@ -26,9 +26,7 @@
       "destructive": false,
       "name": "orla_accountant_export",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -43,8 +41,7 @@
       "readOnly": false,
       "required": [
         "idempotency_key",
-        "names",
-        "space_id"
+        "names"
       ]
     },
     {
@@ -68,8 +65,7 @@
         "description",
         "idempotency_key",
         "occurred_on",
-        "paid_by",
-        "space_id"
+        "paid_by"
       ]
     },
     {
@@ -90,7 +86,6 @@
       "readOnly": false,
       "required": [
         "idempotency_key",
-        "space_id",
         "transaction_id"
       ]
     },
@@ -109,7 +104,6 @@
       "required": [
         "document_id",
         "idempotency_key",
-        "space_id",
         "transaction_id"
       ]
     },
@@ -120,9 +114,7 @@
       "destructive": false,
       "name": "orla_bank_account_status",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -146,8 +138,7 @@
         "amount",
         "idempotency_key",
         "kind",
-        "occurred_on",
-        "space_id"
+        "occurred_on"
       ]
     },
     {
@@ -179,8 +170,7 @@
       "name": "orla_build_report",
       "readOnly": true,
       "required": [
-        "group_by",
-        "space_id"
+        "group_by"
       ]
     },
     {
@@ -191,9 +181,7 @@
       "destructive": false,
       "name": "orla_cash_flow",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -205,9 +193,7 @@
       "destructive": false,
       "name": "orla_cash_forecast",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -218,9 +204,7 @@
       "destructive": false,
       "name": "orla_client_revenue",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -233,8 +217,7 @@
       "readOnly": true,
       "required": [
         "compare_to",
-        "month",
-        "space_id"
+        "month"
       ]
     },
     {
@@ -246,8 +229,7 @@
       "name": "orla_counterparty_check",
       "readOnly": true,
       "required": [
-        "contact_id",
-        "space_id"
+        "contact_id"
       ]
     },
     {
@@ -267,8 +249,7 @@
       "required": [
         "currency",
         "idempotency_key",
-        "name",
-        "space_id"
+        "name"
       ]
     },
     {
@@ -286,8 +267,7 @@
       "required": [
         "document_id",
         "idempotency_key",
-        "preview_id",
-        "space_id"
+        "preview_id"
       ]
     },
     {
@@ -310,8 +290,7 @@
       "readOnly": false,
       "required": [
         "category_id",
-        "idempotency_key",
-        "space_id"
+        "idempotency_key"
       ]
     },
     {
@@ -341,8 +320,7 @@
       "readOnly": false,
       "required": [
         "idempotency_key",
-        "name",
-        "space_id"
+        "name"
       ]
     },
     {
@@ -366,7 +344,6 @@
       "required": [
         "idempotency_key",
         "name",
-        "space_id",
         "target"
       ]
     },
@@ -383,8 +360,7 @@
       "readOnly": false,
       "required": [
         "confirmed",
-        "idempotency_key",
-        "space_id"
+        "idempotency_key"
       ]
     },
     {
@@ -405,8 +381,7 @@
         "frequency",
         "idempotency_key",
         "invoice_id",
-        "preview_id",
-        "space_id"
+        "preview_id"
       ]
     },
     {
@@ -434,8 +409,7 @@
         "day",
         "idempotency_key",
         "name",
-        "pay_from",
-        "space_id"
+        "pay_from"
       ]
     },
     {
@@ -459,8 +433,7 @@
       "required": [
         "every",
         "hour",
-        "idempotency_key",
-        "space_id"
+        "idempotency_key"
       ]
     },
     {
@@ -476,8 +449,7 @@
       "readOnly": false,
       "required": [
         "idempotency_key",
-        "routine_id",
-        "space_id"
+        "routine_id"
       ]
     },
     {
@@ -493,8 +465,7 @@
       "readOnly": false,
       "required": [
         "attachment_id",
-        "idempotency_key",
-        "space_id"
+        "idempotency_key"
       ]
     },
     {
@@ -517,8 +488,7 @@
       "required": [
         "contact_id",
         "idempotency_key",
-        "lines",
-        "space_id"
+        "lines"
       ]
     },
     {
@@ -533,9 +503,7 @@
       "destructive": false,
       "name": "orla_find_contacts",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -547,8 +515,7 @@
       "name": "orla_get_account_balance_history",
       "readOnly": true,
       "required": [
-        "account_name",
-        "space_id"
+        "account_name"
       ]
     },
     {
@@ -560,8 +527,7 @@
       "name": "orla_get_account_holdings",
       "readOnly": true,
       "required": [
-        "account_name",
-        "space_id"
+        "account_name"
       ]
     },
     {
@@ -571,9 +537,7 @@
       "destructive": false,
       "name": "orla_get_accounts_summary",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -582,9 +546,7 @@
       "destructive": false,
       "name": "orla_get_approval_rules",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -594,9 +556,7 @@
       "destructive": false,
       "name": "orla_get_bills_due",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -605,9 +565,7 @@
       "destructive": false,
       "name": "orla_get_bills_summary",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -617,9 +575,7 @@
       "destructive": false,
       "name": "orla_get_book_balance",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -632,8 +588,7 @@
       "name": "orla_get_book_open_documents",
       "readOnly": true,
       "required": [
-        "side",
-        "space_id"
+        "side"
       ]
     },
     {
@@ -646,8 +601,7 @@
       "name": "orla_get_book_owed",
       "readOnly": true,
       "required": [
-        "side",
-        "space_id"
+        "side"
       ]
     },
     {
@@ -659,9 +613,7 @@
       "destructive": false,
       "name": "orla_get_book_trial_balance",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -670,9 +622,7 @@
       "destructive": false,
       "name": "orla_get_business_kpis",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -682,9 +632,7 @@
       "destructive": false,
       "name": "orla_get_calendar_summary",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -694,9 +642,7 @@
       "destructive": false,
       "name": "orla_get_client_concentration",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -705,9 +651,7 @@
       "destructive": false,
       "name": "orla_get_client_payment_speed",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -718,9 +662,7 @@
       "destructive": false,
       "name": "orla_get_collected",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -730,9 +672,7 @@
       "destructive": false,
       "name": "orla_get_collection_measure",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -743,8 +683,7 @@
       "name": "orla_get_contract",
       "readOnly": true,
       "required": [
-        "contract_id",
-        "space_id"
+        "contract_id"
       ]
     },
     {
@@ -755,9 +694,7 @@
       "destructive": false,
       "name": "orla_get_contract_gaps",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -766,9 +703,7 @@
       "destructive": false,
       "name": "orla_get_debtors",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -779,9 +714,7 @@
       "destructive": false,
       "name": "orla_get_debts",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -793,9 +726,7 @@
       "destructive": false,
       "name": "orla_get_exchange_pnl",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -804,9 +735,7 @@
       "destructive": false,
       "name": "orla_get_expected_inflows",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -815,9 +744,7 @@
       "destructive": false,
       "name": "orla_get_forwarding_address",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -827,9 +754,7 @@
       "destructive": false,
       "name": "orla_get_investor_update",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -840,8 +765,7 @@
       "name": "orla_get_invoice_pay_link",
       "readOnly": true,
       "required": [
-        "invoice",
-        "space_id"
+        "invoice"
       ]
     },
     {
@@ -851,9 +775,7 @@
       "destructive": false,
       "name": "orla_get_invoice_summary",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -863,9 +785,7 @@
       "destructive": false,
       "name": "orla_get_liquidity",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -877,8 +797,7 @@
       "name": "orla_get_loan_schedule",
       "readOnly": true,
       "required": [
-        "name",
-        "space_id"
+        "name"
       ]
     },
     {
@@ -890,9 +809,7 @@
       "destructive": false,
       "name": "orla_get_loans",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -901,9 +818,7 @@
       "destructive": false,
       "name": "orla_get_loans_and_debts_summary",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -913,9 +828,7 @@
       "destructive": false,
       "name": "orla_get_money_movement_cost",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -925,9 +838,7 @@
       "destructive": false,
       "name": "orla_get_month_status",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -936,9 +847,7 @@
       "destructive": false,
       "name": "orla_get_paid_out_ahead",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -949,7 +858,6 @@
       "name": "orla_get_payment_brief",
       "readOnly": true,
       "required": [
-        "space_id",
         "who"
       ]
     },
@@ -962,9 +870,7 @@
       "destructive": false,
       "name": "orla_get_payment_queue",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -974,9 +880,7 @@
       "destructive": false,
       "name": "orla_get_payment_week",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -986,9 +890,7 @@
       "destructive": false,
       "name": "orla_get_payments_summary",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -999,8 +901,7 @@
       "name": "orla_get_period_diff",
       "readOnly": true,
       "required": [
-        "month",
-        "space_id"
+        "month"
       ]
     },
     {
@@ -1011,9 +912,7 @@
       "destructive": false,
       "name": "orla_get_projects_pnl",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -1022,9 +921,7 @@
       "destructive": false,
       "name": "orla_get_receivables_and_payables",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -1034,9 +931,7 @@
       "destructive": false,
       "name": "orla_get_recurring_plans",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -1046,9 +941,7 @@
       "destructive": false,
       "name": "orla_get_spending_by_category",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -1059,7 +952,6 @@
       "name": "orla_get_supplier_contract",
       "readOnly": true,
       "required": [
-        "space_id",
         "supplier_contract_id"
       ]
     },
@@ -1070,9 +962,7 @@
       "destructive": false,
       "name": "orla_get_team_access",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -1083,9 +973,7 @@
       "destructive": false,
       "name": "orla_get_top_payees",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -1096,7 +984,6 @@
       "name": "orla_get_transaction_split",
       "readOnly": true,
       "required": [
-        "space_id",
         "transaction_id"
       ]
     },
@@ -1108,9 +995,7 @@
       "destructive": false,
       "name": "orla_get_unbilled_income",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -1120,9 +1005,7 @@
       "destructive": false,
       "name": "orla_get_upcoming_obligations",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -1133,9 +1016,7 @@
       "destructive": false,
       "name": "orla_get_upcoming_payments",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -1144,9 +1025,7 @@
       "destructive": false,
       "name": "orla_get_vat_ahead",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -1155,9 +1034,7 @@
       "destructive": false,
       "name": "orla_get_vat_periods",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -1166,9 +1043,7 @@
       "destructive": false,
       "name": "orla_get_vat_summary",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -1178,9 +1053,7 @@
       "destructive": false,
       "name": "orla_get_whats_burning",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -1189,9 +1062,7 @@
       "destructive": false,
       "name": "orla_get_work_in_progress",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -1206,8 +1077,7 @@
       "readOnly": false,
       "required": [
         "idempotency_key",
-        "name",
-        "space_id"
+        "name"
       ]
     },
     {
@@ -1229,8 +1099,7 @@
         "account_id",
         "document_id",
         "idempotency_key",
-        "preview_id",
-        "space_id"
+        "preview_id"
       ]
     },
     {
@@ -1240,9 +1109,7 @@
       "destructive": false,
       "name": "orla_list_accountant_months",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -1251,9 +1118,7 @@
       "destructive": false,
       "name": "orla_list_accounts",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -1264,7 +1129,6 @@
       "name": "orla_list_attachments",
       "readOnly": true,
       "required": [
-        "space_id",
         "transaction_id"
       ]
     },
@@ -1280,9 +1144,7 @@
       "destructive": false,
       "name": "orla_list_bills",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -1293,9 +1155,7 @@
       "destructive": false,
       "name": "orla_list_budgets",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -1304,9 +1164,7 @@
       "destructive": false,
       "name": "orla_list_categories",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -1315,9 +1173,7 @@
       "destructive": false,
       "name": "orla_list_category_rules",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -1329,9 +1185,7 @@
       "destructive": false,
       "name": "orla_list_connections",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -1341,9 +1195,7 @@
       "destructive": false,
       "name": "orla_list_contracts",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -1354,9 +1206,7 @@
       "destructive": false,
       "name": "orla_list_goals",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -1365,9 +1215,7 @@
       "destructive": false,
       "name": "orla_list_invoice_schedules",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -1381,9 +1229,7 @@
       "destructive": false,
       "name": "orla_list_invoices",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -1392,9 +1238,7 @@
       "destructive": false,
       "name": "orla_list_payments",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -1403,9 +1247,7 @@
       "destructive": false,
       "name": "orla_list_routines",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -1414,9 +1256,7 @@
       "destructive": false,
       "name": "orla_list_shared_expenses",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -1426,9 +1266,7 @@
       "destructive": false,
       "name": "orla_list_supplier_contracts",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -1444,9 +1282,7 @@
       "destructive": false,
       "name": "orla_list_transactions",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -1456,9 +1292,7 @@
       "destructive": false,
       "name": "orla_list_views",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -1478,7 +1312,6 @@
         "bill_id",
         "idempotency_key",
         "preview_id",
-        "space_id",
         "transaction_id"
       ]
     },
@@ -1497,8 +1330,7 @@
       "readOnly": false,
       "required": [
         "idempotency_key",
-        "plan",
-        "space_id"
+        "plan"
       ]
     },
     {
@@ -1518,8 +1350,7 @@
       "readOnly": false,
       "required": [
         "goal",
-        "idempotency_key",
-        "space_id"
+        "idempotency_key"
       ]
     },
     {
@@ -1535,9 +1366,7 @@
       "destructive": false,
       "name": "orla_missing_receipts",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -1547,9 +1376,7 @@
       "destructive": false,
       "name": "orla_month_summary",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -1558,9 +1385,7 @@
       "destructive": false,
       "name": "orla_needs_attention",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -1569,9 +1394,7 @@
       "destructive": false,
       "name": "orla_net_worth",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -1580,9 +1403,7 @@
       "destructive": false,
       "name": "orla_owed",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -1592,9 +1413,7 @@
       "destructive": false,
       "name": "orla_owed_by_age",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -1610,8 +1429,7 @@
       "readOnly": false,
       "required": [
         "idempotency_key",
-        "routine_id",
-        "space_id"
+        "routine_id"
       ]
     },
     {
@@ -1623,8 +1441,7 @@
       "name": "orla_preview_bill_from_document",
       "readOnly": true,
       "required": [
-        "document_id",
-        "space_id"
+        "document_id"
       ]
     },
     {
@@ -1638,8 +1455,7 @@
       "name": "orla_preview_bill_paid_outside",
       "readOnly": true,
       "required": [
-        "bill_id",
-        "space_id"
+        "bill_id"
       ]
     },
     {
@@ -1658,8 +1474,7 @@
       "name": "orla_preview_category_rule",
       "readOnly": true,
       "required": [
-        "category_id",
-        "space_id"
+        "category_id"
       ]
     },
     {
@@ -1671,8 +1486,7 @@
       "name": "orla_preview_import_undo",
       "readOnly": true,
       "required": [
-        "import_mark",
-        "space_id"
+        "import_mark"
       ]
     },
     {
@@ -1684,8 +1498,7 @@
       "name": "orla_preview_invoice_reminder",
       "readOnly": true,
       "required": [
-        "invoice",
-        "space_id"
+        "invoice"
       ]
     },
     {
@@ -1700,8 +1513,7 @@
       "readOnly": true,
       "required": [
         "frequency",
-        "invoice_id",
-        "space_id"
+        "invoice_id"
       ]
     },
     {
@@ -1713,8 +1525,7 @@
       "name": "orla_preview_invoice_send",
       "readOnly": true,
       "required": [
-        "invoice_id",
-        "space_id"
+        "invoice_id"
       ]
     },
     {
@@ -1728,7 +1539,6 @@
       "name": "orla_preview_recategorize",
       "readOnly": true,
       "required": [
-        "space_id",
         "transaction_ids"
       ]
     },
@@ -1749,8 +1559,7 @@
       "readOnly": true,
       "required": [
         "every",
-        "hour",
-        "space_id"
+        "hour"
       ]
     },
     {
@@ -1765,9 +1574,19 @@
       "name": "orla_preview_statement_import",
       "readOnly": true,
       "required": [
-        "document_id",
-        "space_id"
+        "document_id"
       ]
+    },
+    {
+      "arguments": [
+        "part",
+        "question",
+        "section"
+      ],
+      "destructive": false,
+      "name": "orla_product_guide",
+      "readOnly": true,
+      "required": []
     },
     {
       "arguments": [
@@ -1778,8 +1597,7 @@
       "name": "orla_read_bill",
       "readOnly": true,
       "required": [
-        "bill_id",
-        "space_id"
+        "bill_id"
       ]
     },
     {
@@ -1791,8 +1609,7 @@
       "name": "orla_read_contact",
       "readOnly": true,
       "required": [
-        "contact_id",
-        "space_id"
+        "contact_id"
       ]
     },
     {
@@ -1804,8 +1621,7 @@
       "name": "orla_read_invoice",
       "readOnly": true,
       "required": [
-        "invoice_id",
-        "space_id"
+        "invoice_id"
       ]
     },
     {
@@ -1825,7 +1641,6 @@
       "required": [
         "idempotency_key",
         "preview_id",
-        "space_id",
         "transaction_ids"
       ]
     },
@@ -1839,8 +1654,7 @@
       "name": "orla_reconcile_account",
       "readOnly": true,
       "required": [
-        "account_id",
-        "space_id"
+        "account_id"
       ]
     },
     {
@@ -1852,9 +1666,7 @@
       "destructive": false,
       "name": "orla_recurring_spending",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -1869,8 +1681,7 @@
       "readOnly": false,
       "required": [
         "idempotency_key",
-        "period",
-        "space_id"
+        "period"
       ]
     },
     {
@@ -1906,8 +1717,7 @@
       "required": [
         "idempotency_key",
         "invoice_id",
-        "preview_id",
-        "space_id"
+        "preview_id"
       ]
     },
     {
@@ -1925,8 +1735,7 @@
       "required": [
         "idempotency_key",
         "invoice",
-        "preview_id",
-        "space_id"
+        "preview_id"
       ]
     },
     {
@@ -1944,8 +1753,7 @@
       "required": [
         "amount",
         "budget_id",
-        "idempotency_key",
-        "space_id"
+        "idempotency_key"
       ]
     },
     {
@@ -1983,8 +1791,7 @@
       "name": "orla_set_up_company",
       "readOnly": false,
       "required": [
-        "idempotency_key",
-        "space_id"
+        "idempotency_key"
       ]
     },
     {
@@ -1994,9 +1801,7 @@
       "destructive": false,
       "name": "orla_split_balances",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -2013,7 +1818,6 @@
       "required": [
         "idempotency_key",
         "parts",
-        "space_id",
         "transaction_id"
       ]
     },
@@ -2026,9 +1830,7 @@
       "destructive": false,
       "name": "orla_tax_readiness",
       "readOnly": true,
-      "required": [
-        "space_id"
-      ]
+      "required": []
     },
     {
       "arguments": [
@@ -2045,8 +1847,7 @@
       "required": [
         "idempotency_key",
         "import_mark",
-        "preview_id",
-        "space_id"
+        "preview_id"
       ]
     },
     {
@@ -2062,7 +1863,6 @@
       "readOnly": false,
       "required": [
         "idempotency_key",
-        "space_id",
         "undo_token"
       ]
     },
@@ -2080,7 +1880,6 @@
       "readOnly": false,
       "required": [
         "idempotency_key",
-        "space_id",
         "transaction_id"
       ]
     },
@@ -2109,8 +1908,7 @@
       "readOnly": false,
       "required": [
         "contact_id",
-        "idempotency_key",
-        "space_id"
+        "idempotency_key"
       ]
     },
     {
@@ -2133,8 +1931,7 @@
       "readOnly": false,
       "required": [
         "idempotency_key",
-        "invoice_id",
-        "space_id"
+        "invoice_id"
       ]
     },
     {
@@ -2154,8 +1951,7 @@
       "readOnly": false,
       "required": [
         "filename",
-        "idempotency_key",
-        "space_id"
+        "idempotency_key"
       ]
     },
     {
