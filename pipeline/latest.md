@@ -1,6 +1,6 @@
-# Pipeline of cheetah-trade/orla-cli, last 7 days (collected 2026-11-28 20:53)
+# Pipeline of cheetah-trade/orla-cli, last 7 days (collected 2026-11-29 03:08)
 
-Window (UTC): 2026-11-21 19:53:20 – 2026-11-28 19:53:20, every run listed.
+Window (UTC): 2026-11-22 02:08:07 – 2026-11-29 02:08:07, every run listed.
 
 ## CI by workflow
 
@@ -8,17 +8,17 @@ Not run yet: red only because a two-tier CI has not run its suites yet (light ti
 
 | Workflow | Runs | Failed | Not run yet | Failure rate | Reruns | Median min | p90 min |
 |---|---|---|---|---|---|---|---|
-| ci | 172 | 12 | 0 | 7% | 4 | 0.8 | 0.9 |
-| dco | 120 | 14 | 0 | 12% | 0 | 0.1 | 0.2 |
-| Dependabot Updates | 18 | 0 | 0 | 0% | 0 | 0.8 | 0.9 |
+| ci | 160 | 13 | 0 | 8% | 4 | 0.8 | 0.9 |
+| dco | 113 | 11 | 0 | 10% | 0 | 0.1 | 0.2 |
+| Dependabot Updates | 16 | 0 | 0 | 0% | 0 | 0.8 | 0.9 |
 | release | 2 | 0 | 0 | 0% | 0 | 2.6 | 3.7 |
 
 ## Where it fails (jobs of recent failed runs)
 
-- dco / signed-off: 13
-- ci / windows: 9
+- dco / signed-off: 11
+- ci / windows: 8
+- ci / contract-ahead: 5
 - ci / check: 3
-- ci / contract-ahead: 3
 
 ## Why runs fail (error lines of recent failed runs)
 
@@ -33,7 +33,6 @@ Not run yet: red only because a two-tier CI has not run its suites yet (light ti
 - 1× # (Контракт: сверка одного счёта против книги (896d)) has no Signed-off-by line
 - 1× # (Контракт: напоминание по счёту клиенту и ссылка на оплату (180e)) has no Signed-off-by line
 - 1× # (Контракт: orla_set_up_books, настройка книг из чата (37ce)) has no Signed-off-by line
-- 1× # (contract: копия контракта личной двери на девять новых инструментов) has no Signed-off-by line
 
 ## Tests that fail (recent failed runs)
 
@@ -47,5 +46,5 @@ Not run yet: red only because a two-tier CI has not run its suites yet (light ti
 
 ## Pull requests
 
-- Merged, complete UTC days: 61 without bots (0 by bots left out); to merge, bots excluded: median 0.0 h, p90 1.8 h.
-- Open (not drafts): 4; oldest: #28 build(deps): bump actions/checkout from 4 to 7 (8.0 d); #29 build(deps): bump actions/setup-node from 4 to 7 (8.0 d); #31 build(deps-dev): bump typescript from 5.9.3 to 7.0.2 (8.0 d); #103 build(deps-dev): bump @types/node from 22.20.1 to 26.6.7 (0.8 d).
+- Merged, complete UTC days: 58 without bots (0 by bots left out); to merge, bots excluded: median 0.0 h, p90 1.8 h.
+- Open (not drafts): 4; oldest: #28 build(deps): bump actions/checkout from 4 to 7 (8.2 d); #29 build(deps): bump actions/setup-node from 4 to 7 (8.2 d); #31 build(deps-dev): bump typescript from 5.9.3 to 7.0.2 (8.2 d); #103 build(deps-dev): bump @types/node from 22.20.1 to 26.6.7 (1.1 d).
