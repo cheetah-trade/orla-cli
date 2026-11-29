@@ -1,6 +1,6 @@
-# Pipeline of cheetah-trade/orla-cli, last 7 days (collected 2026-11-29 15:53)
+# Pipeline of cheetah-trade/orla-cli, last 7 days (collected 2026-11-29 21:57)
 
-Window (UTC): 2026-11-22 14:53:13 – 2026-11-29 14:53:13, every run listed.
+Window (UTC): 2026-11-22 20:57:30 – 2026-11-29 20:57:30, every run listed.
 
 ## CI by workflow
 
@@ -8,8 +8,8 @@ Not run yet: red only because a two-tier CI has not run its suites yet (light ti
 
 | Workflow | Runs | Failed | Not run yet | Failure rate | Reruns | Median min | p90 min |
 |---|---|---|---|---|---|---|---|
-| ci | 153 | 13 | 0 | 8% | 4 | 0.8 | 0.9 |
-| dco | 110 | 11 | 0 | 10% | 0 | 0.1 | 0.2 |
+| ci | 149 | 13 | 0 | 9% | 4 | 0.8 | 0.9 |
+| dco | 108 | 11 | 0 | 10% | 0 | 0.1 | 0.2 |
 | Dependabot Updates | 16 | 0 | 0 | 0% | 0 | 0.8 | 0.9 |
 | release | 2 | 0 | 0 | 0% | 0 | 2.6 | 3.7 |
 
@@ -47,4 +47,4 @@ Not run yet: red only because a two-tier CI has not run its suites yet (light ti
 ## Pull requests
 
 - Merged, complete UTC days: 58 without bots (0 by bots left out); to merge, bots excluded: median 0.0 h, p90 1.8 h.
-- Open (not drafts): 4; oldest: #28 build(deps): bump actions/checkout from 4 to 7 (8.8 d); #29 build(deps): bump actions/setup-node from 4 to 7 (8.8 d); #31 build(deps-dev): bump typescript from 5.9.3 to 7.0.2 (8.8 d); #103 build(deps-dev): bump @types/node from 22.20.1 to 26.6.7 (1.6 d).
+- Open (not drafts): 4; oldest: #28 build(deps): bump actions/checkout from 4 to 7 (9.0 d); #29 build(deps): bump actions/setup-node from 4 to 7 (9.0 d); #31 build(deps-dev): bump typescript from 5.9.3 to 7.0.2 (9.0 d); #103 build(deps-dev): bump @types/node from 22.20.1 to 26.6.7 (1.9 d).
