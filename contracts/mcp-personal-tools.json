@@ -30,6 +30,24 @@
     },
     {
       "arguments": [
+        "chat_file",
+        "dry_run",
+        "file",
+        "filename",
+        "idempotency_key",
+        "rationale",
+        "read_statement",
+        "space_id"
+      ],
+      "destructive": false,
+      "name": "orla_add_chat_file",
+      "readOnly": false,
+      "required": [
+        "idempotency_key"
+      ]
+    },
+    {
+      "arguments": [
         "dry_run",
         "idempotency_key",
         "names",
