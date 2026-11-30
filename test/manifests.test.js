@@ -82,7 +82,7 @@ test("nothing a directory shows sells a plan or has an em dash", () => {
   const portable = read("plugin.json");
   const ui = portable.extensions["com.openai"].interface;
   const texts = [portable.description, ui.shortDescription, ui.longDescription, ...ui.defaultPrompt];
-  const pitch = /\b(upgrade|pricing|subscribe|subscription|pro plan|free trial|billing)\b/i;
+  const pitch = /\b(upgrade|pricing|subscribe|subscription|pro plan|free trial|billing|paid plans?|orla pro|on free|free account)\b/i;
   for (const text of texts) {
     if (pitch.test(text)) throw new Error(`the directory would show a sales pitch: ${text}`);
     if (text.includes("—")) throw new Error(`em dash in the directory text: ${text}`);
@@ -153,7 +153,7 @@ test("the Antigravity plugin is the same door at the same version", () => {
   if (!existsSync(join(ROOT, plugin.logo))) throw new Error(`logo names ${plugin.logo}, which is not here`);
   const prompts = plugin.suggestedPrompts ?? [];
   if (prompts.length < 1 || prompts.length > 3) throw new Error(`${prompts.length} suggested prompts, Antigravity takes 1 to 3`);
-  const pitch = /\b(upgrade|pricing|subscribe|subscription|pro plan|free trial|billing)\b/i;
+  const pitch = /\b(upgrade|pricing|subscribe|subscription|pro plan|free trial|billing|paid plans?|orla pro|on free|free account)\b/i;
   for (const text of [plugin.displayName, plugin.description, ...prompts]) {
     if (pitch.test(text)) throw new Error(`the marketplace would show a sales pitch: ${text}`);
     if (text.includes("—")) throw new Error(`em dash in the Antigravity text: ${text}`);
