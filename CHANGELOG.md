@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.5.6
+
+- The contract follows the personal door of 01.12.2026: company setup, trip
+  people and invite link, team access and approval rules, vendor contracts,
+  `orla_product_guide`, `orla_add_chat_file`, optional `space_id`.
+- The listing text in `plugin.json` names no plans and no free-tier limits:
+  OpenAI's plugin checks flag pricing in a directory description.
+
 ## 0.5.5
 
 - The contract follows the personal door of 26.11.2026, 136 tools: debtors,
