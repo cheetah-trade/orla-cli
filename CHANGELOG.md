@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.5.7
+
+- The listing text in `plugin.json` says routines, mail and month close are
+  not on every Orla account, the same line as Claude's directory of 01.12.2026.
+
 ## 0.5.6
 
 - The contract follows the personal door of 01.12.2026: company setup, trip
