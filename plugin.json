@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "orla",
-  "version": "0.5.5",
+  "version": "0.5.6",
   "description": "Bookkeeping for growing businesses and people: your assistant books a bank statement after you check the rows, sorts expenses, drafts invoices, shows what a month needs to close. No money moves.",
   "author": {
     "name": "Digital Flow Pte. Ltd.",
