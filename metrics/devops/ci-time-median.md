@@ -30,4 +30,4 @@ target:
 2026-11-28 0.8 GitHub Actions and pull requests · Task Floor
 2026-11-29 0.8 GitHub Actions and pull requests · Task Floor
 2026-11-30 0.7 GitHub Actions and pull requests · Task Floor
-2026-12-01 0.7 GitHub Actions and pull requests · Task Floor
+2026-12-01 0.1 GitHub Actions and pull requests · Task Floor
