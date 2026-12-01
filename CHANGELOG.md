@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.5.9
+
+- The short line reads "Finance back office": OpenAI's portal takes a
+  subtitle of 30 characters or fewer. The segment stays in the description.
+
 ## 0.5.8
 
 - The short line of the ChatGPT listing reads "Finance back office for
