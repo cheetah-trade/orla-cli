@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "orla",
-  "version": "0.5.7",
+  "version": "0.5.8",
   "description": "Bookkeeping for growing businesses and people: your assistant books a bank statement after you check the rows, sorts expenses, drafts invoices, shows what a month needs to close. No money moves.",
   "author": {
     "name": "Digital Flow Pte. Ltd.",
@@ -22,7 +22,7 @@
     "com.openai": {
       "interface": {
         "displayName": "Orla",
-        "shortDescription": "Books for growing businesses",
+        "shortDescription": "Finance back office for individuals and growing businesses",
         "longDescription": "Hand your assistant a bank statement (PDF, photo or CSV): it shows the rows it would book, why any would not and whether the printed balances add up, then books exactly those after your yes. Then ask what the month lacks: payments with no document, bills waiting, whether it is ready to close.\n\nOrla keeps the books for growing businesses and people whose money sits in banks, cards, cash and crypto.\n\nWhat it can read: accounts and last sync, transactions, categories, budgets, net worth, goals, contacts, invoices, supplier bills (flagged on new bank details or a likely duplicate), and Orla's reports: spending, cash flow, VAT, loans, trial balance.\n\nWhat it can record: a transaction and fixes to its category, payee, note or tags; a split; a category rule; a budget, a goal, a recurring payment; a contact; a file on a transaction; a supplier bill from a file, waiting for you to accept it; a bill paid outside Orla, tied to its bank row. A statement can be taken back out within 7 days. Changes to many rows are shown first. Amount, date and account cannot be edited.\n\nIt drafts invoices to your contacts and emails an invoice or reminder only as previewed, if you ticked that letter on the consent screen.\n\nRoutines: questions Orla answers on a schedule by email or Telegram. If your assistant can read your mailbox, it lists a month of bills and receipts and, after one yes, forwards them to your space's bills address.\n\nMonth close: reconciliation, a request to close a ready month that you confirm in Orla, the investor update with its reconciliation status, and business reports.\n\nIt cannot move money: this connection has no payment, transfer or card tool.\n\nOn the consent screen you pick the spaces and whether card numbers, IBANs and wallet addresses show in full or masked (default).\n\nRoutines, mail and month close are not on every Orla account; Settings shows yours.",
         "developerName": "Digital Flow Pte. Ltd.",
         "category": "Finance",

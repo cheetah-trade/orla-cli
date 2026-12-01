@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.5.8
+
+- The short line of the ChatGPT listing reads "Finance back office for
+  individuals and growing businesses", the owner's word of 01.12.2026, in
+  place of "Books for growing businesses".
+
 ## 0.5.7
 
 - The listing text in `plugin.json` says routines, mail and month close are
