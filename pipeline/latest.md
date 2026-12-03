@@ -1,6 +1,6 @@
-# Pipeline of cheetah-trade/orla-cli, last 7 days (collected 2026-12-03 02:08)
+# Pipeline of cheetah-trade/orla-cli, last 7 days (collected 2026-12-03 08:25)
 
-Window (UTC): 2026-11-26 01:08:06 – 2026-12-03 01:08:06, every run listed.
+Window (UTC): 2026-11-26 07:25:23 – 2026-12-03 07:25:23, every run listed.
 
 ## CI by workflow
 
@@ -8,15 +8,15 @@ Not run yet: red only because a two-tier CI has not run its suites yet (light ti
 
 | Workflow | Runs | Failed | Not run yet | Failure rate | Reruns | Median min | p90 min |
 |---|---|---|---|---|---|---|---|
-| dco | 74 | 5 | 0 | 7% | 0 | 0.1 | 0.2 |
-| ci | 56 | 5 | 0 | 9% | 1 | 0.7 | 1.0 |
+| dco | 68 | 4 | 0 | 6% | 0 | 0.1 | 0.2 |
+| ci | 47 | 3 | 0 | 6% | 1 | 0.7 | 1.1 |
 | Dependabot Updates | 14 | 0 | 0 | 0% | 0 | 0.8 | 0.9 |
 | release | 4 | 0 | 0 | 0% | 0 | 1.5 | 1.8 |
 
 ## Where it fails (jobs of recent failed runs)
 
-- dco / signed-off: 5
-- ci / contract-ahead: 4
+- dco / signed-off: 4
+- ci / contract-ahead: 2
 - ci / windows: 1
 - ci / check: 1
 
@@ -26,7 +26,6 @@ Not run yet: red only because a two-tier CI has not run its suites yet (light ti
 - 1× # (Contract: team access and approval rules on the personal door (ledgerly 032d)) has no Signed-off-by line
 - 1× # (Контракт: договоры с поставщиками на личной двери (ledgerly 4adf)) has no Signed-off-by line
 - 1× # (Merge branch 'main' into contract/missing-receipts-direction-fbf6) has no Signed-off-by line
-- 1× # (Merge branch 'main' into contract/upload-content-text) has no Signed-off-by line
 
 ## Tests that fail (recent failed runs)
 
@@ -41,4 +40,4 @@ Not run yet: red only because a two-tier CI has not run its suites yet (light ti
 ## Pull requests
 
 - Merged, complete UTC days: 16 without bots (0 by bots left out); to merge, bots excluded: median 0.1 h, p90 2.0 h.
-- Open (not drafts): 4; oldest: #28 build(deps): bump actions/checkout from 4 to 7 (12.2 d); #29 build(deps): bump actions/setup-node from 4 to 7 (12.2 d); #31 build(deps-dev): bump typescript from 5.9.3 to 7.0.2 (12.2 d); #103 build(deps-dev): bump @types/node from 22.20.1 to 26.6.11 (5.1 d).
+- Open (not drafts): 4; oldest: #28 build(deps): bump actions/checkout from 4 to 7 (12.5 d); #29 build(deps): bump actions/setup-node from 4 to 7 (12.5 d); #31 build(deps-dev): bump typescript from 5.9.3 to 7.0.2 (12.5 d); #103 build(deps-dev): bump @types/node from 22.20.1 to 26.6.11 (5.3 d).
