@@ -1,4 +1,4 @@
-# Delivery of orla-cli (counted 2026-12-03 06:00 from Task Floor's run logs and linked pull requests; counts only)
+# Delivery of orla-cli (counted 2026-12-04 06:00 from Task Floor's run logs and linked pull requests; counts only)
 
 KPI 1: pull request wait to merge (open → merge). KPI 2: conversion to merge = merged / (merged + closed unmerged + reverted). Goal for nudges: zero (answers, permissions, «go on», status checks, restarts, stops for the owner). Outcomes: change failure = (reverted + hotfixes) / (merged + reverted); rework = finished work the owner sent back to verify or restart, or another task continued; time to restore = a reverted change's merge to its revert's.
 
@@ -14,6 +14,10 @@ KPI 1: pull request wait to merge (open → merge). KPI 2: conversion to merge =
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Sessions outside Task Floor | 0 | 0 | 1 | 1 | 0 | 0 | — | 0 / 0 / 0 / 0 | 0 | 0 | — | — | — | — |
 | **All** | 0 | 0 | 1 | 1 | 0 | 0 | — | 0 / 0 / 0 / 0 | 0 | 0 | — | — | — | — |
+
+## Pull requests Delivery sees
+
+Of the people's pull requests merged in the last 7 days (bots left out), 1 of 10 (10%) are linked to a task or a session (by a link in the conversation or by its claude/… or codex/… branch). Not seen: cheetah-trade/orla-cli#102, cheetah-trade/orla-cli#100, cheetah-trade/orla-cli#105, cheetah-trade/orla-cli#104, cheetah-trade/orla-cli#106, cheetah-trade/orla-cli#108, cheetah-trade/orla-cli#107, cheetah-trade/orla-cli#110, cheetah-trade/orla-cli#109.
 
 ## Context compactions by model and effort
 
@@ -41,15 +45,13 @@ Work as a share of task time that was not «off» (owner: waits for the owner, i
 
 ## What hangs now
 
-- offline: «Anton MacBook Air Old» (member-1cf130e8): Anton MacBook Air Old silent since 03.12 05:53
+- offline: «Anton MacBook Air Old» (member-1cf130e8): Anton MacBook Air Old silent since 04.12 05:50
 - offline: «Roman Dubina's Mac» (member-4c77dcbf): Roman Dubina's Mac silent since 13.10 19:51
-- offline: «Anton MacBook Pro» (member-500ccf82): Anton MacBook Pro silent since 03.12 00:02
-- offline: «Anton MacBook Pro Old» (member-6d504cb7): Anton MacBook Pro Old silent since 03.12 05:49
-- offline: «Anton Mac Mini» (member-70ee94bc): Anton Mac Mini silent since 02.12 16:08
+- offline: «Anton MacBook Pro» (member-500ccf82): Anton MacBook Pro silent since 04.12 02:28
 - offline: «Gera Skalski's Mac» (member-c20323c4): Gera Skalski's Mac silent since 22.10 16:09
 - offline: «Gera Skalski's Mac» (member-d7405858): Gera Skalski's Mac silent since 22.10 15:59
-- offline: «Anton MacBook Air» (member-e1dacae1): Anton MacBook Air silent since 03.12 05:17
-- offline: «Irina's Mac» (member-fd1d09bf): Irina's Mac silent since 03.12 05:57
+- offline: «Anton MacBook Air» (member-e1dacae1): Anton MacBook Air silent since 04.12 03:39
+- offline: «Irina's Mac» (member-fd1d09bf): Irina's Mac silent since 04.12 05:24
 
 ## Quality by agent and model
 
@@ -67,16 +69,16 @@ Outcomes by how many other runs were going as a run started (last 30 days): on i
 
 | Load | Other runs | Runs | Failed | Stopped by you | Rating (n) | As is (n) | Claims contradicted (n) |
 |---|---|---|---|---|---|---|---|
-| Same subscription | 0 | 1624 | 2% | 0% | — | — | 3% (300) |
-| Same subscription | 1 | 1015 | 2% | 0% | — | — | 1% (154) |
-| Same subscription | 2–3 | 883 | 2% | 0% | — | — | 3% (233) |
-| Same Mac | 0 | 1459 | 2% | 0% | — | — | 2% (272) |
-| Same Mac | 1 | 994 | 2% | 0% | — | — | 2% (164) |
-| Same Mac | 2–3 | 978 | 2% | 0% | — | — | 2% (223) |
+| Same subscription | 0 | 1678 | 2% | 0% | — | — | 2% (328) |
+| Same subscription | 1 | 1054 | 2% | 0% | — | — | 2% (163) |
+| Same subscription | 2–3 | 892 | 2% | 0% | — | — | 3% (231) |
+| Same Mac | 0 | 1518 | 2% | 0% | — | — | 2% (294) |
+| Same Mac | 1 | 1030 | 2% | 0% | — | — | 2% (176) |
+| Same Mac | 2–3 | 985 | 2% | 0% | — | — | 3% (224) |
 | Same Mac | 4–7 | 91 | 1% | 0% | — | — | 4% (28) |
-| Same agent | 0 | 953 | 2% | 0% | — | — | 4% (185) |
-| Same agent | 1 | 290 | 0% | 0% | — | — | 2% (53) |
-| Same agent | 2–3 | 151 | 1% | 0% | — | — | 2% (40) |
+| Same agent | 0 | 981 | 2% | 0% | — | — | 4% (201) |
+| Same agent | 1 | 301 | 0% | 0% | — | — | 2% (62) |
+| Same agent | 2–3 | 157 | 1% | 0% | — | — | 6% (36) |
 | Same agent | 4–7 | 13 | 0% | 0% | — | — | 0% (4) |
 
 
