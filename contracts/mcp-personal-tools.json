@@ -206,6 +206,7 @@
         "account",
         "days",
         "detail",
+        "scenario",
         "space_id"
       ],
       "destructive": false,
