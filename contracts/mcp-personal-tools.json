@@ -526,6 +526,18 @@
     },
     {
       "arguments": [
+        "limit",
+        "query"
+      ],
+      "destructive": false,
+      "name": "orla_find_tools",
+      "readOnly": true,
+      "required": [
+        "query"
+      ]
+    },
+    {
+      "arguments": [
         "account_name",
         "days",
         "space_id"
