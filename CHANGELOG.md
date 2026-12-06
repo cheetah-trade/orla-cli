@@ -2,6 +2,10 @@
 
 ## 0.5.10
 
+- ChatGPT search reads the name, the subtitle and the root keywords of
+  `plugin.json`, not the long description, so the keywords now name what the
+  connector does: bookkeeping, budgets, expenses, bank statements, receipts,
+  invoices, bills, cash flow, VAT, reconciliation and the rest (26 in all).
 - The registry entry (`server.json`) is titled "Orla Finance", carries the
   site's icon (PNG 512x512 and SVG from `www.orla.finance`) and reads "Orla
   Finance books in any MCP client. It reads and records as you and has no tool
