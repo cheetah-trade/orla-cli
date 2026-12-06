@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.5.10
+
+- The registry entry (`server.json`) is titled "Orla Finance", carries the
+  site's icon (PNG 512x512 and SVG from `www.orla.finance`) and reads "Orla
+  Finance books in any MCP client. It reads and records as you and has no tool
+  that pays." (92 characters, the registry takes 100).
+- The ChatGPT listing (`plugin.json`) opens with the same line: it is the
+  plugin's `description` and the first paragraph of `longDescription`.
+- Listing text only: the server and the CLI behave as in 0.5.9.
+
 ## 0.5.9
 
 - The short line reads "Finance back office": OpenAI's portal takes a

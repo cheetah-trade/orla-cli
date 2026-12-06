@@ -1,9 +1,25 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "finance.orla/orla",
-  "title": "Orla",
-  "description": "Bookkeeping for people and growing businesses, from your own books. It cannot move money.",
-  "version": "0.5.9",
+  "title": "Orla Finance",
+  "description": "Orla Finance books in any MCP client. It reads and records as you and has no tool that pays.",
+  "icons": [
+    {
+      "src": "https://www.orla.finance/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    },
+    {
+      "src": "https://www.orla.finance/icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "version": "0.5.10",
   "websiteUrl": "https://www.orla.finance/en/mcp-claude?utm_source=directory&utm_medium=mcp&utm_campaign=mcp-registry",
   "repository": {
     "url": "https://github.com/cheetah-trade/orla-cli",
@@ -20,7 +36,7 @@
       "registryType": "npm",
       "registryBaseUrl": "https://registry.npmjs.org",
       "identifier": "orla-cli",
-      "version": "0.5.9",
+      "version": "0.5.10",
       "runtimeHint": "npx",
       "transport": {
         "type": "stdio"
