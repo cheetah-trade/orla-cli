@@ -1,5 +1,7 @@
 # orla
 
+[![MCP Badge](https://lobehub.com/badge/mcp/cheetah-trade-orla-cli)](https://lobehub.com/mcp/cheetah-trade-orla-cli)
+
 Your [Orla](https://orla.finance) books from a terminal, and a stdio bridge for
 MCP clients that cannot speak HTTP.
 
