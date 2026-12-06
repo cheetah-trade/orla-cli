@@ -248,6 +248,16 @@ Rules every write here keeps:
 - A space accepts at most 200 recorded entries in any 24 hours; a recorded transaction, a recategorize batch, a file and a new account each count as one, and so does every row booked from a statement. Reads do not count.
 - `orla_recategorize` applies exactly what its preview showed, within 15
   minutes, or nothing. Never widen the batch after the person said yes.
+- The writes that overwrite or remove (`orla_amend_transaction`,
+  `orla_set_budget`, `orla_split_transaction`, `orla_unsplit_transaction`,
+  `orla_delete_routine`, `orla_detach_document`, `orla_undo_planning_change`,
+  `orla_create_invite_link`) may answer their first call with a preview
+  instead of the change: `preview: true`, `written: false`, `before`, `after`
+  and a `preview_token` good for 15 minutes. Nothing changed. Show the person
+  before and after; on their yes, send the same call again with the same
+  arguments, the same `idempotency_key` and that `preview_token`. An answer
+  with `applied: true` is the change itself, as before. A token refused as
+  stale, expired or not this call's changed nothing: preview again.
 - `orla_import_statement` books exactly the rows its preview listed as new,
   within 15 minutes, or nothing. A statement longer than the room left books its newest rows that fit; the preview says how many wait and when room comes back.
 - `orla_upload_document` takes one file, base64, 180 KB at most. It books

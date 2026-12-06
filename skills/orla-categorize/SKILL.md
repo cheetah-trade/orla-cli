@@ -117,7 +117,16 @@ orla_amend_transaction(
 )
 ```
 
-Read the answer rather than assuming it. A write comes back as
+Read the answer rather than assuming it. On a personal connection Orla may
+answer this first call with a preview instead of the change: `preview: true`,
+`written: false`, `before` (the row as it is), `after` (the row as it would be)
+and a `preview_token`. Nothing has changed yet. Show the person the before and
+after, and on their yes send the very same call again, same arguments and same
+`idempotency_key`, with that `preview_token` added. The token is good for 15
+minutes; if Orla refuses it as stale, expired or not this call's, nothing was
+changed: call again without it and show the new preview.
+
+A write that went through comes back as
 `{"applied": true, "proposal_id": null, "result": {...}}`, and `applied` is the
 field that says it landed. A `proposal_id` beside it means the change was queued
 for a person to approve instead of being written. Reporting "done" on a queued
