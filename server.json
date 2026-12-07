@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "finance.orla/orla",
   "title": "Orla Finance",
-  "description": "Orla Finance books in any MCP client. It reads and records as you and has no tool that pays.",
+  "description": "Orla is a back-office and payments automation platform. This connector keeps books but cannot pay.",
   "icons": [
     {
       "src": "https://www.orla.finance/icon.png",

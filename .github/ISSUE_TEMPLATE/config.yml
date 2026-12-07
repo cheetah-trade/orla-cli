@@ -8,4 +8,4 @@ contact_links:
     about: Report privately. Please do not open a public issue.
   - name: Setup notes per client
     url: https://orla.finance/en/ai-agents
-    about: Claude, Cursor, VS Code, Zed and Windsurf, step by step.
+    about: Claude, Grok Build (formerly Cursor), VS Code, Zed and Windsurf, step by step.

@@ -1,6 +1,7 @@
 # orla
 
 [![MCP Badge](https://lobehub.com/badge/mcp/cheetah-trade-orla-cli)](https://lobehub.com/mcp/cheetah-trade-orla-cli)
+[![Glama MCP server](https://glama.ai/mcp/servers/cheetah-trade/orla-cli/badges/score.svg)](https://glama.ai/mcp/servers/cheetah-trade/orla-cli)
 
 Your [Orla](https://orla.finance) books from a terminal, and a stdio bridge for
 MCP clients that cannot speak HTTP.
@@ -262,8 +263,7 @@ gemini extensions install https://github.com/cheetah-trade/orla-cli
 ```
 
 The extension signs in as `https://orla.finance/mcp-gemini-cli.json`, a client
-document Orla publishes for it, because the door registers no clients on the
-fly. The first tool call opens Orla's consent page in your browser, so it needs
+document Orla publishes for it. The first tool call opens Orla's consent page in your browser, so it needs
 a machine with one. Gemini CLI is a client Orla has not met on a live connection
 yet, so the page names it as an unfamiliar client and shows where the code goes.
 The extension gallery finds the repository by this file and the
@@ -295,14 +295,16 @@ Press Authenticate next to Orla: Orla's consent page opens in your browser,
 you pick the spaces Antigravity may see, and Allow. Antigravity signs in with
 its own client document, `https://antigravity.google/oauth/client-metadata.json`.
 
-## As a Cursor plugin
+## As a Grok Build plugin (formerly Cursor)
 
-`.cursor-plugin/plugin.json` makes this repository a Cursor plugin: the
-personal door over HTTP and the skills in `skills/`, with no local command.
-Install it from the Cursor marketplace, or try it locally: copy the repository
-to `~/.cursor/plugins/local/orla/` and run Developer: Reload Window.
+Cursor became Grok Build on 30 November 2026. `.cursor-plugin/plugin.json`
+makes this repository a Grok Build plugin: the personal door over HTTP and the
+skills in `skills/`, with no local command. Install it from the plugin
+marketplace, or try it locally: copy the repository to
+`~/.cursor/plugins/local/orla/` and reload the window.
 
-Or add the door by hand in `~/.cursor/mcp.json`:
+Or add the door by hand in `~/.cursor/mcp.json` (Grok Build kept the file and
+its form, and the Grok Build TUI reads it too):
 
 ```json
 {
@@ -315,10 +317,17 @@ Or add the door by hand in `~/.cursor/mcp.json`:
 }
 ```
 
-The `auth` block matters: Orla registers no clients on the fly, and Cursor
-signs in with its own client document. Press Connect next to Orla: Orla's
-consent page opens in your browser, you pick the spaces Cursor may see, and
-Allow. Nothing on this connection moves money.
+The `auth` block signs Grok Build in with Cursor's own client document, which
+Orla knows by name. Without it Grok Build registers itself, and the consent
+page names it as an unfamiliar client. Open Customize, then MCPs, and connect
+Orla: Orla's consent page opens in your browser, you pick the spaces Grok Build
+may see, and Allow. Nothing on this connection moves money.
+
+## Glama
+
+Orla is listed on [Glama](https://glama.ai/mcp/servers/cheetah-trade/orla-cli),
+where you can read its tools before installing and try the server in Glama's
+MCP Inspector.
 
 ## Where the token lives
 

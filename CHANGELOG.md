@@ -2,16 +2,25 @@
 
 ## 0.5.10
 
+- One line for the registry entry (`server.json`) and the ChatGPT listing
+  (`plugin.json`, its `description` and the first paragraph of
+  `longDescription`): "Orla is a back-office and payments automation
+  platform. This connector keeps books but cannot pay." (98 characters, the
+  registry takes 100). Orla the product pays bills and contractors; this
+  connection has no tool that does.
 - ChatGPT search reads the name, the subtitle and the root keywords of
   `plugin.json`, not the long description, so the keywords now name what the
   connector does: bookkeeping, budgets, expenses, bank statements, receipts,
-  invoices, bills, cash flow, VAT, reconciliation and the rest (26 in all).
-- The registry entry (`server.json`) is titled "Orla Finance", carries the
-  site's icon (PNG 512x512 and SVG from `www.orla.finance`) and reads "Orla
-  Finance books in any MCP client. It reads and records as you and has no tool
-  that pays." (92 characters, the registry takes 100).
-- The ChatGPT listing (`plugin.json`) opens with the same line: it is the
-  plugin's `description` and the first paragraph of `longDescription`.
+  invoices, bills, cash flow, VAT, reconciliation and the rest (25 in all).
+  No keyword or line speaks of the size of a business.
+- The registry entry is titled "Orla Finance" and carries the site's icon
+  (PNG 512x512 and SVG from `www.orla.finance`).
+- Cursor is now Grok Build: the plugin's description and the README say so.
+  The file (`~/.cursor/mcp.json`) and the client document
+  (`https://cursor.com/oauth/mcp-client.json`) stay as they were.
+- The README no longer says the door registers no clients: it has offered
+  narrow dynamic registration since 29 November 2026. A Glama badge and a
+  Glama section join the README.
 - Listing text only: the server and the CLI behave as in 0.5.9.
 
 ## 0.5.9
