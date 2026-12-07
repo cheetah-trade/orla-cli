@@ -122,10 +122,9 @@ test("the Gemini CLI extension is the same door at the same version", () => {
   if (server.url || server.command || server.args || server.headers) {
     throw new Error("the extension reaches the door over streamable HTTP only, with no local command and no headers");
   }
-  // The door registers no clients (no registration_endpoint, only client id
-  // metadata documents), and Gemini CLI without a clientId stops with "No
-  // client ID provided and dynamic registration not supported". The client id
-  // is our own document for it, served at that address by the site.
+  // The extension signs in by our own client document for Gemini CLI, served
+  // at that address by the site, so the consent page shows one stable client
+  // rather than a fresh registration per machine.
   if (server.oauth?.enabled !== true || server.oauth?.clientId !== "https://orla.finance/mcp-gemini-cli.json") {
     throw new Error(`gemini-extension.json signs in as ${JSON.stringify(server.oauth)}`);
   }
@@ -182,7 +181,7 @@ test("the Cursor plugin is the same plugin, signs in as Cursor and ships the ski
   if (name !== "orla") throw new Error(`the server is named ${name}`);
   if (server.url !== PERSONAL_DOOR) throw new Error(`the Cursor plugin points at ${server.url}`);
   if (server.command || server.args || server.headers) throw new Error("the Cursor plugin runs no command and carries no header");
-  // Orla has no dynamic registration: Cursor signs in by its own client document (24.11.2026).
+  // Grok Build (formerly Cursor) signs in by Cursor's own client document, which Orla knows by name (24.11.2026).
   if (server.auth?.CLIENT_ID !== "https://cursor.com/oauth/mcp-client.json") {
     throw new Error(`the Cursor plugin signs in as ${server.auth?.CLIENT_ID}`);
   }

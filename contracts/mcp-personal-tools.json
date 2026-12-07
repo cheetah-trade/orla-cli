@@ -94,6 +94,7 @@
         "idempotency_key",
         "note",
         "payee",
+        "preview_token",
         "rationale",
         "space_id",
         "tags",
@@ -371,6 +372,7 @@
         "confirmed",
         "dry_run",
         "idempotency_key",
+        "preview_token",
         "rationale",
         "space_id"
       ],
@@ -459,6 +461,7 @@
       "arguments": [
         "dry_run",
         "idempotency_key",
+        "preview_token",
         "rationale",
         "routine_id",
         "space_id"
@@ -476,6 +479,7 @@
         "attachment_id",
         "dry_run",
         "idempotency_key",
+        "preview_token",
         "rationale",
         "space_id"
       ],
@@ -1775,6 +1779,7 @@
         "budget_id",
         "dry_run",
         "idempotency_key",
+        "preview_token",
         "rationale",
         "space_id"
       ],
@@ -1839,6 +1844,7 @@
         "dry_run",
         "idempotency_key",
         "parts",
+        "preview_token",
         "rationale",
         "space_id",
         "transaction_id"
@@ -1885,6 +1891,7 @@
       "arguments": [
         "dry_run",
         "idempotency_key",
+        "preview_token",
         "rationale",
         "space_id",
         "undo_token"
@@ -1902,6 +1909,7 @@
         "category_id",
         "dry_run",
         "idempotency_key",
+        "preview_token",
         "rationale",
         "space_id",
         "transaction_id"

@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "orla",
   "displayName": "Orla",
-  "version": "0.5.9",
+  "version": "0.5.10",
   "description": "Your own Orla books in Antigravity: read and record transactions, categories, budgets and reports over the personal connection. It cannot move money.",
   "logo": "assets/logo.png",
   "suggestedPrompts": [
@@ -21,7 +21,6 @@
     "bookkeeping",
     "budgets",
     "personal-finance",
-    "small-business",
     "mcp"
   ]
 }
