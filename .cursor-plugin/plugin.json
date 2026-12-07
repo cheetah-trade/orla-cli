@@ -1,7 +1,7 @@
 {
   "name": "orla",
   "version": "0.5.10",
-  "description": "Orla is a back-office and payments automation platform. In Grok Build (formerly Cursor) this plugin keeps your Orla books over the personal connection, with five bookkeeping skills: read and record transactions, budgets and reports, send invoices after a preview. It cannot move money.",
+  "description": "Orla Finance is a back-office and payments automation platform. In Grok Build (formerly Cursor) this plugin keeps your Orla books over the personal connection, with five bookkeeping skills: read and record transactions, budgets and reports, send invoices after a preview. It cannot move money.",
   "author": {
     "name": "Digital Flow Pte. Ltd."
   },

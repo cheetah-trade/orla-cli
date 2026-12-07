@@ -7,7 +7,9 @@
   `longDescription`): "Orla is a back-office and payments automation
   platform. This connector keeps books but cannot pay." (98 characters, the
   registry takes 100). Orla the product pays bills and contractors; this
-  connection has no tool that does.
+  connection has no tool that does. The long description and the Grok Build
+  plugin open with the full name, "Orla Finance is a back-office and payments
+  automation platform."
 - ChatGPT search reads the name, the subtitle and the root keywords of
   `plugin.json`, not the long description, so the keywords now name what the
   connector does: bookkeeping, budgets, expenses, bank statements, receipts,
