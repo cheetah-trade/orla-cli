@@ -1251,6 +1251,21 @@
     },
     {
       "arguments": [
+        "contact",
+        "limit",
+        "month",
+        "offset",
+        "query",
+        "space_id",
+        "type"
+      ],
+      "destructive": false,
+      "name": "orla_list_documents",
+      "readOnly": true,
+      "required": []
+    },
+    {
+      "arguments": [
         "name",
         "space_id",
         "status"
