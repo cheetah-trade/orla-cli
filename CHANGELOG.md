@@ -20,6 +20,10 @@
 - Cursor is now Grok Build: the plugin's description and the README say so.
   The file (`~/.cursor/mcp.json`) and the client document
   (`https://cursor.com/oauth/mcp-client.json`) stay as they were.
+- The contract copy (`contracts/mcp-personal-tools.json`) follows production:
+  eight tools that change records take the optional `preview_token`, as the
+  personal door has listed since its preview step went live. Nothing becomes
+  required.
 - The README no longer says the door registers no clients: it has offered
   narrow dynamic registration since 29 November 2026. A Glama badge and a
   Glama section join the README.
