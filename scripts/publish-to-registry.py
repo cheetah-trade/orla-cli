@@ -1,8 +1,12 @@
 #!/usr/bin/env python3
+# /// script
+# requires-python = ">=3.10"
+# dependencies = ["cryptography"]
+# ///
 """Publish server.json to the official MCP registry, without their CLI.
 
-    python3 scripts/publish-to-registry.py            # show what would be sent
-    python3 scripts/publish-to-registry.py --apply    # publish
+    uv run scripts/publish-to-registry.py            # show what would be sent, check the key
+    uv run scripts/publish-to-registry.py --apply    # publish
 
 Why not `mcp-publisher`: by this project's rules a third-party binary that runs
 locally next to a private key has to pass the supply chain gate
@@ -20,12 +24,15 @@ describes their CLI.
   4. POST /v0/publish with server.json and the header Authorization: Bearer <token>
 
 The domain is proven by a TXT record on orla.finance (`v=MCPv1; k=ed25519; p=<key>`),
-in place since 28.08.2026. The private half lives in
-~/.claude/.secrets/orla-mcp-registry.env and is never copied here.
+in place since 28.08.2026. The private half lives on the publishing machine in
+~/.claude/.secrets/mcp-registry-ed25519.hex (the 32-byte seed, hex, one line)
+and is never copied here; ORLA_MCP_REGISTRY_KEY names another file.
 """
 from __future__ import annotations
 
+import base64
 import json
+import os
 import pathlib
 import sys
 import urllib.error
@@ -52,17 +59,68 @@ DOMAIN = "orla.finance"
 #: there, `/v0/auth/dns` answers 401 with the words "published record may be
 #: stale", which is exactly what happened on 19.09.2026 at the first attempt.
 AUTH_PATH = "/v0/auth/http"
-SECRETS = pathlib.Path.home() / ".claude" / ".secrets" / "orla-mcp-registry.env"
+SECRETS_DIR = pathlib.Path.home() / ".claude" / ".secrets"
+#: Where the seed is looked for, first hit wins: a file named by
+#: ORLA_MCP_REGISTRY_KEY, the hex file the key has lived in since 0.5.10, and the
+#: env file (MCP_REGISTRY_ED25519_SEED=<hex>) this script read before that.
+KEY_FILES = [
+    *([pathlib.Path(os.environ["ORLA_MCP_REGISTRY_KEY"]).expanduser()] if os.environ.get("ORLA_MCP_REGISTRY_KEY") else []),
+    SECRETS_DIR / "mcp-registry-ed25519.hex",
+    SECRETS_DIR / "orla-mcp-registry.env",
+]
+AUTH_URL = f"https://{DOMAIN}/.well-known/mcp-registry-auth"
 SERVER_JSON = pathlib.Path(__file__).resolve().parents[1] / "server.json"
 
 
 def seed() -> bytes:
-    if not SECRETS.exists():
-        sys.exit(f"{SECRETS} is missing: the domain key is created once and lives only there")
-    for line in SECRETS.read_text().splitlines():
-        if line.startswith("MCP_REGISTRY_ED25519_SEED"):
-            return bytes.fromhex(line.split("=", 1)[1].strip())
-    sys.exit(f"{SECRETS} has no MCP_REGISTRY_ED25519_SEED")
+    """The private seed, read from the first key file that exists. Its bytes are
+    never printed: what the dry run shows is the public half."""
+    for path in KEY_FILES:
+        if not path.exists():
+            continue
+        text = path.read_text()
+        if path.suffix == ".env":
+            line = next((l for l in text.splitlines() if l.startswith("MCP_REGISTRY_ED25519_SEED")), None)
+            if line is None:
+                sys.exit(f"{path} has no MCP_REGISTRY_ED25519_SEED")
+            text = line.split("=", 1)[1]
+        try:
+            raw = bytes.fromhex(text.strip())
+        except ValueError:
+            sys.exit(f"{path} is not one line of hex")
+        if len(raw) != 32:
+            sys.exit(f"{path} holds {len(raw)} bytes, an Ed25519 seed is 32")
+        return raw
+    tried = ", ".join(str(p) for p in KEY_FILES)
+    sys.exit(f"no registry key: looked in {tried}. The domain key is created once and lives only on the publishing machine")
+
+
+def public_key(raw_seed: bytes) -> str:
+    try:
+        import cryptography  # noqa: F401
+    except ModuleNotFoundError:
+        sys.exit("the key needs the cryptography package: run this script with `uv run scripts/publish-to-registry.py`")
+    from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PrivateKey
+    from cryptography.hazmat.primitives.serialization import Encoding, PublicFormat
+
+    pub = Ed25519PrivateKey.from_private_bytes(raw_seed).public_key().public_bytes(Encoding.Raw, PublicFormat.Raw)
+    return base64.b64encode(pub).decode()
+
+
+def published_key() -> str | None:
+    """The public key the registry will check the signature with: the `p=` of
+    the domain's auth file."""
+    try:
+        with urllib.request.urlopen(AUTH_URL, timeout=15) as response:
+            text = response.read().decode()
+    except urllib.error.URLError as err:
+        print(f"  could not read {AUTH_URL}: {err}")
+        return None
+    for part in text.split(";"):
+        name, _, value = part.strip().partition("=")
+        if name == "p":
+            return value.strip()
+    return None
 
 
 def call(method: str, path: str, body: object, token: str | None = None) -> dict:
@@ -118,6 +176,16 @@ def main() -> None:
         document.pop("packages", None)
         print("package: none declared, the listing goes out with the remote door only")
 
+    # The key is checked on the dry run too: a release should learn that the
+    # key is missing or is not the domain's before it asks the registry.
+    raw_seed = seed()
+    ours, theirs = public_key(raw_seed), published_key()
+    print(f"key: public half {ours}")
+    if theirs is not None and theirs != ours:
+        sys.exit(f"the key does not match {AUTH_URL} (it names {theirs}): the registry would refuse the signature")
+    if theirs is not None:
+        print(f"key: matches {AUTH_URL}")
+
     if not apply:
         print("\nthis was a dry run. Repeat with --apply.")
         return
@@ -127,7 +195,7 @@ def main() -> None:
     # narrow, so the time is taken right before the request.
     from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PrivateKey
 
-    key = Ed25519PrivateKey.from_private_bytes(seed())
+    key = Ed25519PrivateKey.from_private_bytes(raw_seed)
     timestamp = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     signature = key.sign(timestamp.encode()).hex()
 

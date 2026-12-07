@@ -66,7 +66,8 @@ file instead (`AUTH_PATH` in the script). Remove the TXT record when access to
 DNS comes back; while it stands, `/v0/auth/dns` answers 401 and says the record
 may be stale.
 
-Publish with `scripts/publish-to-registry.py --apply`. It signs a timestamp with
+Publish with `uv run scripts/publish-to-registry.py --apply` (uv brings the
+`cryptography` package the script declares in its header). It signs a timestamp with
 the private half of that key, exchanges it for a registry token and posts
 `server.json`. Run it without `--apply` first: that prints what would go.
 
@@ -88,8 +89,14 @@ Two things it will refuse, neither of which is in the registry's documentation:
 - a `description` longer than 100 characters
 - a package whose published `package.json` has no `mcpName`
 
-The keypair belongs in `~/.claude/.secrets/orla-mcp-registry.env` — not in this
-repository and not in CI.
+The private half of the key lives on the publishing machine in
+`~/.claude/.secrets/mcp-registry-ed25519.hex`: the 32-byte Ed25519 seed as one
+line of hex, file mode 600. Not in this repository and not in CI. The script
+also takes a file named by `ORLA_MCP_REGISTRY_KEY`, and still reads the older
+`~/.claude/.secrets/orla-mcp-registry.env` (`MCP_REGISTRY_ED25519_SEED=<hex>`)
+when the hex file is absent. The dry run loads the key, prints its public half
+and checks it against the `p=` of `/.well-known/mcp-registry-auth`, so a missing
+or wrong key shows up before `--apply`.
 
 ## The plugin half
 
