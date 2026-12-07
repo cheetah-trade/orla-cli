@@ -463,6 +463,23 @@
         "idempotency_key",
         "preview_token",
         "rationale",
+        "space_id",
+        "transaction_ids"
+      ],
+      "destructive": true,
+      "name": "orla_delete_my_transactions",
+      "readOnly": false,
+      "required": [
+        "idempotency_key",
+        "transaction_ids"
+      ]
+    },
+    {
+      "arguments": [
+        "dry_run",
+        "idempotency_key",
+        "preview_token",
+        "rationale",
         "routine_id",
         "space_id"
       ],
