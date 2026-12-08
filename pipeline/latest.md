@@ -1,6 +1,6 @@
-# Pipeline of cheetah-trade/orla-cli, last 7 days (collected 2026-12-08 15:09)
+# Pipeline of cheetah-trade/orla-cli, last 7 days (collected 2026-12-08 21:34)
 
-Window (UTC): 2026-12-01 14:09:13 – 2026-12-08 14:09:13, every run listed.
+Window (UTC): 2026-12-01 20:34:19 – 2026-12-08 20:34:19, every run listed.
 
 ## CI by workflow
 
@@ -8,20 +8,19 @@ Not run yet: red only because a two-tier CI has not run its suites yet (light ti
 
 | Workflow | Runs | Failed | Not run yet | Failure rate | Reruns | Median min | p90 min |
 |---|---|---|---|---|---|---|---|
-| dco | 43 | 2 | 0 | 5% | 0 | 0.1 | 0.2 |
-| ci | 33 | 2 | 0 | 6% | 0 | 0.8 | 0.9 |
-| Dependabot Updates | 8 | 0 | 0 | 0% | 0 | 0.9 | 1.0 |
-| release | 3 | 0 | 0 | 0% | 0 | 1.4 | 55.4 |
+| ci | 25 | 2 | 0 | 8% | 0 | 0.8 | 0.9 |
+| dco | 24 | 1 | 0 | 4% | 0 | 0.1 | 0.1 |
+| Dependabot Updates | 4 | 0 | 0 | 0% | 0 | 0.8 | 0.9 |
+| release | 1 | 0 | 0 | 0% | 0 | 55.4 | 55.4 |
 
 ## Where it fails (jobs of recent failed runs)
 
-- dco / signed-off: 2
 - ci / contract-ahead: 2
+- dco / signed-off: 1
 
 ## Why runs fail (error lines of recent failed runs)
 
 - 1× # (contracts: add orla_get_changes (read-only, cursor)) has no Signed-off-by line
-- 1× the pull request description, line #: Пункт: нет - owner's word in conversation, not a backlog item
 
 ## Tests that fail (recent failed runs)
 
@@ -36,4 +35,4 @@ Not run yet: red only because a two-tier CI has not run its suites yet (light ti
 ## Pull requests
 
 - Merged, complete UTC days: 9 without bots (0 by bots left out); to merge, bots excluded: median 0.2 h, p90 0.6 h.
-- Open (not drafts): 4; oldest: #28 build(deps): bump actions/checkout from 4 to 7 (17.7 d); #31 build(deps-dev): bump typescript from 5.9.3 to 7.0.2 (17.7 d); #111 build(deps): bump actions/setup-node from 4 to 6 (3.6 d); #112 build(deps-dev): bump @types/node from 22.20.1 to 26.6.11 (3.6 d).
+- Open (not drafts): 4; oldest: #28 build(deps): bump actions/checkout from 4 to 7 (18.0 d); #31 build(deps-dev): bump typescript from 5.9.3 to 7.0.2 (18.0 d); #111 build(deps): bump actions/setup-node from 4 to 6 (3.9 d); #112 build(deps-dev): bump @types/node from 22.20.1 to 26.6.11 (3.9 d).
