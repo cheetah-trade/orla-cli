@@ -688,6 +688,15 @@
     },
     {
       "arguments": [
+        "cursor"
+      ],
+      "destructive": false,
+      "name": "orla_get_changes",
+      "readOnly": true,
+      "required": []
+    },
+    {
+      "arguments": [
         "months",
         "space_id"
       ],
