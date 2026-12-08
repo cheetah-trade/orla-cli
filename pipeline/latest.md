@@ -1,6 +1,6 @@
-# Pipeline of cheetah-trade/orla-cli, last 7 days (collected 2026-12-08 08:44)
+# Pipeline of cheetah-trade/orla-cli, last 7 days (collected 2026-12-08 15:09)
 
-Window (UTC): 2026-12-01 07:44:48 – 2026-12-08 07:44:48, every run listed.
+Window (UTC): 2026-12-01 14:09:13 – 2026-12-08 14:09:13, every run listed.
 
 ## CI by workflow
 
@@ -36,4 +36,4 @@ Not run yet: red only because a two-tier CI has not run its suites yet (light ti
 ## Pull requests
 
 - Merged, complete UTC days: 9 without bots (0 by bots left out); to merge, bots excluded: median 0.2 h, p90 0.6 h.
-- Open (not drafts): 4; oldest: #28 build(deps): bump actions/checkout from 4 to 7 (17.5 d); #31 build(deps-dev): bump typescript from 5.9.3 to 7.0.2 (17.5 d); #111 build(deps): bump actions/setup-node from 4 to 6 (3.3 d); #112 build(deps-dev): bump @types/node from 22.20.1 to 26.6.11 (3.3 d).
+- Open (not drafts): 4; oldest: #28 build(deps): bump actions/checkout from 4 to 7 (17.7 d); #31 build(deps-dev): bump typescript from 5.9.3 to 7.0.2 (17.7 d); #111 build(deps): bump actions/setup-node from 4 to 6 (3.6 d); #112 build(deps-dev): bump @types/node from 22.20.1 to 26.6.11 (3.6 d).
