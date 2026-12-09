@@ -112,6 +112,13 @@
           ]
         }
       }
+    },
+    "com.nousresearch.hermes": {
+      "servers": {
+        "orla": {
+          "trust": "untrusted"
+        }
+      }
     }
   }
 }

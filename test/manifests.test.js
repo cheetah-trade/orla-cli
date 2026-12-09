@@ -191,3 +191,18 @@ test("the Cursor plugin is the same plugin, signs in as Cursor and ships the ski
   }
   if (/plan|upgrade|pricing|subscription/i.test(cursor.description)) throw new Error("the Cursor card promotes a plan");
 });
+
+test("Hermes asks a person before it calls any server this plugin declares", () => {
+  // Hermes Agent gives a plugin's MCP server full trust unless the manifest says
+  // otherwise, and this door can change records and email clients. `untrusted`
+  // makes Hermes ask before every call and refuse it when nobody can answer.
+  const trust = read("plugin.json").extensions?.["com.nousresearch.hermes"]?.servers ?? {};
+  const declared = Object.keys(read("mcp.json").mcpServers);
+  for (const name of declared) {
+    if (trust[name]?.trust !== "untrusted") {
+      throw new Error(`Hermes would give the server ${name} trust ${trust[name]?.trust ?? "full (its default)"}`);
+    }
+  }
+  const unknown = Object.keys(trust).filter((name) => !declared.includes(name));
+  if (unknown.length) throw new Error(`plugin.json sets Hermes trust for ${unknown.join(", ")}, not in mcp.json`);
+});
