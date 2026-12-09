@@ -323,6 +323,51 @@ page names it as an unfamiliar client. Open Customize, then MCPs, and connect
 Orla: Orla's consent page opens in your browser, you pick the spaces Grok Build
 may see, and Allow. Nothing on this connection moves money.
 
+## As a Hermes Agent plugin
+
+`plugin.json`, `mcp.json` and `skills/` also make this repository a portable
+plugin for [Hermes Agent](https://hermesagent.com): the personal door over HTTP
+and the five skills. To install it and sign in:
+
+```bash
+hermes plugins install cheetah-trade/orla-cli --no-enable
+hermes plugins enable orla
+hermes mcp add orla --url https://app.orla.finance/api/mcp/personal --auth oauth
+```
+
+The last command opens Orla's consent page in your browser. You pick the spaces
+Hermes may see, and Hermes keeps the token in `~/.hermes/mcp-tokens/`, in a file
+only your user can read (`0600`). To sign in again later, run
+`hermes mcp login orla`.
+
+What to know before you install:
+
+- Tool calls go to `app.orla.finance`. What Orla returns (accounts,
+  transactions, invoices, documents) enters the conversation, so it also
+  reaches the provider of the model you run.
+- The connection cannot move money. It only reads unless you tick "Also allow
+  changes" on the consent page. Then it can change and delete records. Emailing
+  clients invoices or payment reminders needs separate ticks. With the invoice
+  tick, a recurring schedule can email later invoices from Orla without a new
+  Hermes prompt.
+- `plugin.json` marks the server `untrusted`, so Hermes asks you before every
+  tool call, reads included, and refuses it in a run where nobody can answer.
+  Choosing Session or Always for a tool, setting `trust: full`, YOLO mode or
+  `approvals.mode: off` lifts that.
+- Use Hermes 1.0.0 or later. In older versions `hermes mcp add` replaces the
+  plugin's entry and drops the `untrusted` mark, so calls run unasked.
+- Orla serves the list of tools, so it can change without a new commit here.
+- If an Orla tool fails, the agent may report it to Orla: the tool's name, the
+  error code and a technical sentence. This works on a read-only connection too.
+  It is a tool call like any other, so by default Hermes asks you first.
+- The `orla` skill also describes this CLI. If the agent follows it, it runs
+  `npx -y orla-cli`, which downloads the package from npm and has a sign-in and
+  session of its own ([Where the token lives](#where-the-token-lives)). That
+  sign-in asks for read and write access, with no "Also allow changes" box, and
+  the `untrusted` mark does not cover it, because the CLI runs as a shell
+  command. Plain `orla login` cannot move money; `orla login --agent` opens a
+  separate connection for an agent with its own budget.
+
 ## Glama
 
 Orla is listed on [Glama](https://glama.ai/mcp/servers/cheetah-trade/orla-cli),
