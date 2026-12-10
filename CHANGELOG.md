@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.5.11
+
+- Listing text only: the npm, Gemini CLI, Antigravity and Claude plugin
+  descriptions and the README now open with the same sentence. The npm
+  homepage points to https://www.orla.finance/en/mcp, and the registry title
+  reads "Orla". The server and the CLI behave as in 0.5.10.
+
 ## 0.5.10
 
 - One line for the registry entry (`server.json`) and the ChatGPT listing

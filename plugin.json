@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "orla",
-  "version": "0.5.10",
+  "version": "0.5.11",
   "description": "Orla is a back-office and payments automation platform. This connector keeps books but cannot pay.",
   "author": {
     "name": "Digital Flow Pte. Ltd.",

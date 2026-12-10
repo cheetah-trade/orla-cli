@@ -1,11 +1,11 @@
 {
   "name": "orla-cli",
-  "version": "0.5.10",
-  "description": "Your Orla books from the terminal, and a stdio MCP bridge for clients that cannot speak HTTP.",
+  "version": "0.5.11",
+  "description": "Orla Finance is a back-office and payments automation platform. This package is its CLI and MCP bridge: it reads and records your Orla books. Signed in as you, it cannot pay.",
   "mcpName": "finance.orla/orla",
   "license": "MIT",
   "author": "Digital Flow Pte. Ltd.",
-  "homepage": "https://orla.finance/en/ai-agents/api",
+  "homepage": "https://www.orla.finance/en/mcp",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/cheetah-trade/orla-cli.git"

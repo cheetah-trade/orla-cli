@@ -1,7 +1,7 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "finance.orla/orla",
-  "title": "Orla Finance",
+  "title": "Orla",
   "description": "Orla is a back-office and payments automation platform. This connector keeps books but cannot pay.",
   "icons": [
     {
@@ -19,7 +19,7 @@
       ]
     }
   ],
-  "version": "0.5.10",
+  "version": "0.5.11",
   "websiteUrl": "https://www.orla.finance/en/mcp-claude?utm_source=directory&utm_medium=mcp&utm_campaign=mcp-registry",
   "repository": {
     "url": "https://github.com/cheetah-trade/orla-cli",
@@ -36,7 +36,7 @@
       "registryType": "npm",
       "registryBaseUrl": "https://registry.npmjs.org",
       "identifier": "orla-cli",
-      "version": "0.5.10",
+      "version": "0.5.11",
       "runtimeHint": "npx",
       "transport": {
         "type": "stdio"
