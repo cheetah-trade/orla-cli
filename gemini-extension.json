@@ -1,7 +1,7 @@
 {
   "name": "orla",
-  "version": "0.5.10",
-  "description": "Your own Orla books in Gemini CLI: read and record transactions, categories, budgets and reports over the personal MCP connection. No tool here moves money.",
+  "version": "0.5.11",
+  "description": "Orla Finance is a back-office and payments automation platform. In Gemini CLI this extension reads your Orla books and reports, and records transactions, categories and budgets. It cannot move money.",
   "mcpServers": {
     "orla": {
       "httpUrl": "https://app.orla.finance/api/mcp/personal",

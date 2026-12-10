@@ -3,8 +3,10 @@
 [![MCP Badge](https://lobehub.com/badge/mcp/cheetah-trade-orla-cli)](https://lobehub.com/mcp/cheetah-trade-orla-cli)
 [![Glama MCP server](https://glama.ai/mcp/servers/cheetah-trade/orla-cli/badges/score.svg)](https://glama.ai/mcp/servers/cheetah-trade/orla-cli)
 
-Your [Orla](https://orla.finance) books from a terminal, and a stdio bridge for
-MCP clients that cannot speak HTTP.
+[Orla Finance](https://www.orla.finance) is a back-office and payments automation
+platform. This repository is its command line and MCP connection: it reads and
+records your Orla books from a terminal or any MCP client, with a stdio bridge
+for clients that cannot speak HTTP. Signed in as you, it has no tool that pays.
 
 ```bash
 npx orla-cli login

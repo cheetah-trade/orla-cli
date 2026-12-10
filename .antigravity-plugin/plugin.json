@@ -2,8 +2,8 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "orla",
   "displayName": "Orla",
-  "version": "0.5.10",
-  "description": "Your own Orla books in Antigravity: read and record transactions, categories, budgets and reports over the personal connection. It cannot move money.",
+  "version": "0.5.11",
+  "description": "Orla Finance is a back-office and payments automation platform. In Antigravity this plugin reads your Orla books and reports, and records transactions, categories and budgets. It cannot move money.",
   "logo": "assets/logo.png",
   "suggestedPrompts": [
     "What did I spend on software last month in Orla?",

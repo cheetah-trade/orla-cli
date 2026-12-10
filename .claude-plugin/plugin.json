@@ -1,7 +1,7 @@
 {
   "name": "orla",
-  "description": "Bookkeeping skills over your own Orla books, on the personal MCP connection. No tool here moves money.",
-  "version": "0.5.10",
+  "description": "Orla Finance is a back-office and payments automation platform. This plugin adds bookkeeping skills over your own Orla books. It cannot move money.",
+  "version": "0.5.11",
   "author": {
     "name": "Digital Flow Pte. Ltd."
   },
