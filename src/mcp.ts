@@ -16,6 +16,7 @@
 import { createInterface } from "node:readline";
 
 import { accessToken, DEFAULT_API, doorPath, login, reach, requestTimeoutMs } from "./auth.js";
+import { cardKey, openAnswer } from "./cardKey.js";
 import { badAnswer, describe, doorClosed, rateLimited, refused, sessionExpired } from "./errors.js";
 import { clear, load } from "./store.js";
 import { version } from "./version.js";
@@ -263,12 +264,59 @@ export async function bridge(apiBase: string = DEFAULT_API): Promise<void> {
   await relayed;
 }
 
+/**
+ * `orla_card_details` asked of the bridge without a key of the caller's own.
+ * A client that sends `device_key` holds the private half and opens the answer
+ * itself, so that request is relayed untouched.
+ */
+function wantsCardKey(request: Rpc): boolean {
+  if (request.method !== "tools/call") return false;
+  const params = request.params as { name?: unknown; arguments?: Record<string, unknown> } | undefined;
+  return params?.name === "orla_card_details" && params.arguments?.["device_key"] === undefined;
+}
+
+function withDeviceKey(request: Rpc): Rpc {
+  const params = request.params as { arguments?: Record<string, unknown> };
+  return { ...request, params: { ...params, arguments: { ...params.arguments, device_key: cardKey().jwk } } };
+}
+
+/**
+ * Open a sealed card face in place, or turn the answer into a tool error.
+ *
+ * The ciphertext must never reach the model as if it were the number, and a
+ * failure to open it must not take the bridge down; the person is told what
+ * happened and that nothing else was shown.
+ */
+function openSealedAnswer(answer: Rpc): void {
+  const result = answer.result as { structuredContent?: { data?: { sealed?: unknown } } } | undefined;
+  if (typeof result?.structuredContent?.data?.sealed !== "string") return;
+  try {
+    answer.result = openAnswer(result, cardKey().privateKey);
+  } catch (err) {
+    process.stderr.write(`orla: could not open the sealed card face (${describe(err).message})\n`);
+    answer.result = {
+      isError: true,
+      content: [
+        {
+          type: "text",
+          text:
+            "The card face came back sealed to a key, and it could not be opened on this machine " +
+            "(it was sealed to a different key, or was damaged). Nothing else was shown. " +
+            "Ask for the card details again from the machine that holds the key.",
+        },
+      ],
+    };
+  }
+}
+
 async function relay(request: Rpc, signIn: SignIn): Promise<void> {
   const answersTo = request.id !== undefined && request.id !== null;
   try {
     const headers: Record<string, string> = request.method ? { "Mcp-Method": String(request.method) } : {};
-    const answer = await post(request, headers);
+    const sealing = wantsCardKey(request);
+    const answer = await post(sealing ? withDeviceKey(request) : request, headers);
     if (!answersTo) return;
+    if (sealing) openSealedAnswer(answer);
     // A protocol error Orla could not tie to a request comes back with
     // `id: null`; the client is waiting on this id and would wait forever.
     line(answer.id === undefined || answer.id === null ? { ...answer, id: request.id } : answer);

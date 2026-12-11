@@ -55,12 +55,28 @@ re-pointed by an update.
 | `orla tx list` | Transactions. `--from --to --search --account --limit` (50 by default, at most 200). |
 | `orla tx add` | Record one. `--account --kind --amount --date [--payee --note]`. |
 | `orla export` | Every matching row as CSV on stdout, read 200 at a time. `--limit` stops early. |
+| `orla card details` | The card number, expiry and CVV, opened on this machine. Agent door only (`orla login --agent`). `--space <id>`, `--json`. See "Card numbers" below. |
 | `orla feedback <bug\|idea\|problem> "text"` | Tell the Orla team about a bug, a problem or an idea. Shows the text and asks first; `--yes` sends without asking (scripts), `--space <id>` names the space it is about. Nothing in the books changes. |
 | `orla tools` | Which tools this connection was given. |
 | `orla mcp [--api URL]` | stdio bridge (below). |
 | `orla version` | Which version this is. |
 
 `--space <id>` on anything space-scoped, `--json` for machine-readable output.
+
+## Card numbers
+
+On the agent door, `orla_card_details` can come back sealed: the card issuer
+encrypts the face to a public key the caller sends (`device_key`, a P-256 JWK),
+so Orla's server never sees the number. This CLI keeps a P-256 key for that in
+your stored session (next to the tokens, same keychain or 0600 file rules) and
+sends only its public half.
+
+- `orla card details` asks, opens the answer locally and prints the face.
+- The stdio bridge (`orla mcp`) adds `device_key` to `orla_card_details` calls
+  that have none and opens a sealed answer before the client sees it. If it
+  cannot be opened (sealed to another key, damaged), the client gets a tool
+  error and never the ciphertext. A call that already carries its own
+  `device_key` is relayed untouched.
 
 ## For a program, or an agent
 

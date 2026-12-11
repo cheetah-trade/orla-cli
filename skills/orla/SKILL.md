@@ -63,6 +63,7 @@ transactions`, no `orla tx remove`, no `orla space`.
 | `orla tx list` | transactions | `--from --to --search --account --limit --space` |
 | `orla tx add` | record one transaction | `--account --amount` required; `--kind --date --payee --note` optional; `--space` |
 | `orla export` | the same rows as CSV on stdout | the `tx list` filters; limit defaults to 500 |
+| `orla card details` | the card number, expiry and CVV, opened on this machine | agent door only; `--space` optional |
 | `orla feedback <bug\|idea\|problem> "text"` | send a bug, a problem or an idea to the Orla team | asks before sending; `--yes` sends without asking (required without a terminal); `--space` optional |
 | `orla tools` | which tools this connection is given | |
 | `orla mcp` | stdio bridge, for clients that cannot speak HTTP | `--api URL` |

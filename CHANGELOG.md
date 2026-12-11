@@ -1,5 +1,16 @@
 # Changelog
 
+## Unreleased
+
+- Card numbers sealed to this machine. On the agent door `orla_card_details`
+  accepts a `device_key` (public P-256 JWK) and, where the issuer seals the
+  card face, answers with a compact JWE (ECDH-ES, A256GCM) instead of the
+  number. The CLI keeps the private key in the stored session (`cardKey`),
+  `orla card details` opens the answer and prints the face, and the stdio
+  bridge adds the key to such calls and opens the answer before the client
+  sees it. An answer that cannot be opened becomes a readable tool error,
+  never the ciphertext.
+
 ## 0.5.11
 
 - Listing text only: the npm, Gemini CLI, Antigravity and Claude plugin
