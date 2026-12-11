@@ -9,6 +9,7 @@
 import { randomUUID } from "node:crypto";
 
 import { describe, noSpaces, spaceRequired, usage } from "./errors.js";
+import { cardKey, openSealed } from "./cardKey.js";
 import { callTool } from "./mcp.js";
 import { load, save } from "./store.js";
 
@@ -364,4 +365,24 @@ export async function feedback(
   process.stderr.write(
     answer["already_sent"] ? "already sent a moment ago; not sent twice\n" : "sent to the Orla team, thank you\n",
   );
+}
+
+/**
+ * `orla card details`: the card face, opened on this machine.
+ *
+ * The tool exists on the agent door only. The public key goes with the call;
+ * where the issuer seals the face, what comes back is a JWE that only this
+ * machine's private key opens, and Orla never sees the number. A face the
+ * issuer does not seal comes back plain and is printed as it came.
+ */
+export async function cardDetails(spaceId: string, json: boolean): Promise<void> {
+  const { privateKey, jwk } = cardKey();
+  const data = (await callTool("orla_card_details", { space_id: spaceId, device_key: jwk })) as Row;
+  const { sealed, how: _how, ...rest } = data;
+  void _how;
+  const face = typeof sealed === "string" ? { ...openSealed(sealed, privateKey), ...rest } : data;
+  if (json) return printJson(face);
+  for (const [key, value] of Object.entries(face)) {
+    if (value !== null && value !== undefined) process.stdout.write(`${key.padEnd(18)}${String(value)}\n`);
+  }
 }

@@ -12,6 +12,7 @@ import { createInterface } from "node:readline/promises";
 import { DEFAULT_API, login, revoke } from "./auth.js";
 import {
   accounts,
+  cardDetails,
   feedback,
   isFeedbackKind,
   localToday,
@@ -136,13 +137,13 @@ async function run(argv: string[]): Promise<void> {
     return;
   }
 
-  if (!["accounts", "export", "tx"].includes(command)) {
+  if (!["accounts", "export", "tx", "card"].includes(command)) {
     throw usage(`unknown command: ${command}\n\n${USAGE}`);
   }
 
   // Before the space is resolved: a bad --limit is the command line's fault and
   // says so without a single request.
-  const sub = words[1] ?? "list";
+  const sub = words[1] ?? (command === "card" ? "" : "list");
   const limit =
     command === "export"
       ? parseLimit(optional(flags, "limit"))
@@ -151,6 +152,12 @@ async function run(argv: string[]): Promise<void> {
         : undefined;
 
   const spaceId = await resolveSpace(optional(flags, "space"));
+
+  if (command === "card") {
+    if (sub !== "details") throw usage("orla card details [--space <id>] [--json]");
+    await cardDetails(spaceId, json);
+    return;
+  }
 
   if (command === "accounts") {
     await accounts(spaceId, json);

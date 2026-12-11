@@ -44,6 +44,13 @@ export type Session = {
    * was not issued for.
    */
   door?: "personal" | "agent";
+  /**
+   * This machine's private key for sealed card numbers (PKCS8 PEM, P-256).
+   * Made on the first `orla card details` or sealed `orla_card_details` call
+   * and kept here so the number sealed to it can be opened later. Never sent
+   * anywhere: Orla only gets the public half.
+   */
+  cardKey?: string;
 };
 
 function filePath(): string {
