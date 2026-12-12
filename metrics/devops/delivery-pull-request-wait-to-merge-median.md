@@ -13,3 +13,4 @@ target:
 2026-11-26 1.2 Task Floor run logs and linked pull requests · Task Floor
 2026-11-27 0 Task Floor run logs and linked pull requests · Task Floor
 2026-12-06 0.3 Task Floor run logs and linked pull requests · Task Floor
+2026-12-11 10.7 Task Floor run logs and linked pull requests · Task Floor
