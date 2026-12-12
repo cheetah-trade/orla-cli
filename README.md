@@ -351,13 +351,22 @@ HTTP and the skills in `skills/`, with no local command. In Kimi Code:
 /reload
 ```
 
-In Kimi Work, give the repository link to Plugin Builder, then install Orla
-from the Personal tab of the plugin marketplace.
+In Kimi Work, open Plugins, press Custom Plugin and give Plugin Builder the
+repository link, then press Install on Orla's card. The plugin is installed
+from this repository, not picked from Kimi's own catalogue.
 
-Sign in with `/mcp-config login orla`: Orla's consent page opens in your
-browser, you pick the spaces Kimi may see, and Allow. Kimi registers itself on
-first sign-in, so the consent page names it as an unfamiliar client. Nothing on
-this connection moves money.
+Kimi shows Orla as connected before any sign-in: the door answers the
+connection and the list of tools, and refuses only a call. So ask about your
+books. The first call is refused, and Kimi Code should then offer the sign-in:
+Orla's consent page opens in your browser, you pick the spaces Kimi may see,
+and Allow. `/mcp-config login orla` opens the same page once Kimi shows Orla
+waiting for sign-in, not before. Kimi registers itself on first sign-in, so the
+consent page names it as an unfamiliar client. Nothing on this connection moves
+money.
+
+Installing in Kimi Code 2.10.0 and in Kimi Work 3.2.33 was run on 2026-12-12.
+The sign-in was not: it follows Kimi Code's source, and a turn of Kimi's model
+needs a paid Kimi plan.
 
 ## As a Hermes Agent plugin
 
