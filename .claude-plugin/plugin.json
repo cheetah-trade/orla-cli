@@ -1,7 +1,7 @@
 {
   "name": "orla",
   "description": "Orla Finance is a back-office and payments automation platform. This plugin adds bookkeeping skills over your own Orla books. It cannot move money.",
-  "version": "0.5.11",
+  "version": "0.5.12",
   "author": {
     "name": "Digital Flow Pte. Ltd."
   },

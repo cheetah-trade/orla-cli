@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 0.5.12
+
 - Kimi plugin. `kimi.plugin.json` at the root makes the repository installable
   in Kimi Code (`/plugins install https://github.com/cheetah-trade/orla-cli`)
   and importable in Kimi Work: the personal door over HTTP and the five

@@ -1,6 +1,6 @@
 {
   "name": "orla",
-  "version": "0.5.11",
+  "version": "0.5.12",
   "description": "Orla Finance is a back-office and payments automation platform. In Gemini CLI this extension reads your Orla books and reports, and records transactions, categories and budgets. It cannot move money.",
   "mcpServers": {
     "orla": {

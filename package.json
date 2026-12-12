@@ -1,6 +1,6 @@
 {
   "name": "orla-cli",
-  "version": "0.5.11",
+  "version": "0.5.12",
   "description": "Orla Finance is a back-office and payments automation platform. This package is its CLI and MCP bridge: it reads and records your Orla books. Signed in as you, it cannot pay.",
   "mcpName": "finance.orla/orla",
   "license": "MIT",
