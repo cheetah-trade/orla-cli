@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+## 0.5.13
+
+- README, "As a Kimi plugin": the sign-in starts from a question about your
+  books, not from `/mcp-config login orla`. Kimi shows Orla as connected before
+  any sign-in and offers it after the first refused call. The Kimi Work step
+  no longer reads as a marketplace listing.
+
 ## 0.5.12
 
 - Kimi plugin. `kimi.plugin.json` at the root makes the repository installable
