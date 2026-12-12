@@ -1,4 +1,4 @@
-# Delivery of orla-cli (counted 2026-12-11 06:00 from Task Floor's run logs and linked pull requests; counts only)
+# Delivery of orla-cli (counted 2026-12-12 06:00 from Task Floor's run logs and linked pull requests; counts only)
 
 KPI 1: pull request wait to merge (open → merge). KPI 2: conversion to merge = merged / (merged + closed unmerged + reverted). Goal for nudges: zero (answers, permissions, «go on», status checks, restarts, stops for the owner). Outcomes: change failure = (reverted + hotfixes) / (merged + reverted); rework = finished work the owner sent back to verify or restart, or another task continued; time to restore = a reverted change's merge to its revert's.
 
@@ -6,19 +6,19 @@ KPI 1: pull request wait to merge (open → merge). KPI 2: conversion to merge =
 
 | Agent | Tasks | Output tokens | PRs opened | Merged | Wait median h | Wait mean h | Conversion | Closed / reverted / open / no PR | Nudges | Runaway | Rating | Change failure | Rework | Restore h |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Sessions outside Task Floor | 0 | 0 | 1 | 0 | — | — | — | 0 / 0 / 0 / 0 | 0 | 0 | — | — | — | — |
-| **All** | 0 | 0 | 1 | 0 | — | — | — | 0 / 0 / 0 / 0 | 0 | 0 | — | — | — | — |
+| Sessions outside Task Floor | 0 | 0 | 0 | 1 | 10.7 | 10.7 | — | 0 / 0 / 0 / 0 | 0 | 0 | — | — | — | — |
+| **All** | 0 | 0 | 0 | 1 | 10.7 | 10.7 | — | 0 / 0 / 0 / 0 | 0 | 0 | — | — | — | — |
 
 ## Last 7 days
 
 | Agent | Tasks | Output tokens | PRs opened | Merged | Wait median h | Wait mean h | Conversion | Closed / reverted / open / no PR | Nudges | Runaway | Rating | Change failure | Rework | Restore h |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Sessions outside Task Floor | 0 | 0 | 2 | 1 | 0.3 | 0.3 | — | 0 / 0 / 0 / 0 | 0 | 0 | — | — | — | — |
-| **All** | 0 | 0 | 2 | 1 | 0.3 | 0.3 | — | 0 / 0 / 0 / 0 | 0 | 0 | — | — | — | — |
+| Sessions outside Task Floor | 0 | 0 | 2 | 2 | 5.5 | 5.5 | — | 0 / 0 / 0 / 0 | 0 | 0 | — | — | — | — |
+| **All** | 0 | 0 | 2 | 2 | 5.5 | 5.5 | — | 0 / 0 / 0 / 0 | 0 | 0 | — | — | — | — |
 
 ## Pull requests Delivery sees
 
-Of the people's pull requests merged in the last 7 days (bots left out), 1 of 10 (10%) are linked to a task or a session (by a link in the conversation or by its claude/… or codex/… branch). Not seen: cheetah-trade/orla-cli#115, cheetah-trade/orla-cli#113, cheetah-trade/orla-cli#119, cheetah-trade/orla-cli#118, cheetah-trade/orla-cli#117, cheetah-trade/orla-cli#116, cheetah-trade/orla-cli#120, cheetah-trade/orla-cli#121, cheetah-trade/orla-cli#122.
+Of the people's pull requests merged in the last 7 days (bots left out), 2 of 11 (18%) are linked to a task or a session (by a link in the conversation or by its claude/… or codex/… branch). Not seen: cheetah-trade/orla-cli#115, cheetah-trade/orla-cli#113, cheetah-trade/orla-cli#119, cheetah-trade/orla-cli#118, cheetah-trade/orla-cli#117, cheetah-trade/orla-cli#116, cheetah-trade/orla-cli#120, cheetah-trade/orla-cli#121, cheetah-trade/orla-cli#122.
 
 ## Context compactions by model and effort
 
@@ -46,11 +46,12 @@ Work as a share of task time that was not «off» (owner: waits for the owner, i
 
 ## What hangs now
 
-- offline: «Anton MacBook Air Old» (member-1cf130e8): Anton MacBook Air Old silent since 10.12 13:30
 - offline: «Roman Dubina's Mac» (member-4c77dcbf): Roman Dubina's Mac silent since 13.10 19:51
+- offline: «Anton MacBook Pro Old» (member-6d504cb7): Anton MacBook Pro Old silent since 12.12 04:35
+- offline: «Shamil B.'s Mac» (member-b3bb0125): Shamil B.'s Mac silent since 12.12 05:57
 - offline: «Gera Skalski's Mac» (member-c20323c4): Gera Skalski's Mac silent since 22.10 16:09
 - offline: «Gera Skalski's Mac» (member-d7405858): Gera Skalski's Mac silent since 22.10 15:59
-- offline: «Irina's Mac» (member-fd1d09bf): Irina's Mac silent since 11.12 05:38
+- offline: «Anton MacBook Air» (member-e1dacae1): Anton MacBook Air silent since 12.12 05:01
 
 ## Quality by agent and model
 
@@ -68,16 +69,16 @@ Outcomes by how many other runs were going as a run started (last 30 days): on i
 
 | Load | Other runs | Runs | Failed | Stopped by you | Rating (n) | As is (n) | Claims contradicted (n) |
 |---|---|---|---|---|---|---|---|
-| Same subscription | 0 | 1741 | 3% | 0% | — | — | 4% (409) |
-| Same subscription | 1 | 758 | 4% | 0% | — | — | 5% (164) |
-| Same subscription | 2–3 | 485 | 2% | 0% | — | — | 1% (205) |
-| Same Mac | 0 | 1819 | 3% | 0% | — | — | 4% (416) |
-| Same Mac | 1 | 756 | 5% | 0% | — | — | 5% (172) |
-| Same Mac | 2–3 | 405 | 2% | 0% | — | — | 2% (189) |
+| Same subscription | 0 | 1802 | 3% | 0% | — | — | 4% (446) |
+| Same subscription | 1 | 752 | 4% | 0% | — | — | 5% (175) |
+| Same subscription | 2–3 | 447 | 2% | 0% | — | — | 1% (205) |
+| Same Mac | 0 | 1874 | 3% | 0% | — | — | 4% (449) |
+| Same Mac | 1 | 754 | 5% | 0% | — | — | 5% (187) |
+| Same Mac | 2–3 | 369 | 2% | 0% | — | — | 2% (189) |
 | Same Mac | 4–7 | 4 | 0% | 0% | — | — | 0% (1) |
-| Same agent | 0 | 712 | 2% | 0% | — | — | 3% (243) |
-| Same agent | 1 | 124 | 2% | 0% | — | — | 5% (37) |
-| Same agent | 2–3 | 68 | 0% | 0% | — | — | 5% (22) |
+| Same agent | 0 | 754 | 2% | 0% | — | — | 3% (256) |
+| Same agent | 1 | 133 | 2% | 0% | — | — | 5% (41) |
+| Same agent | 2–3 | 69 | 0% | 0% | — | — | 4% (25) |
 | Same agent | 4–7 | 13 | 0% | 0% | — | — | 0% (4) |
 
 
