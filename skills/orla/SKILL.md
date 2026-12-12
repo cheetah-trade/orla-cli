@@ -25,11 +25,11 @@ found. **Do not run it before every command.**
 
 ```sh
 node --version          # 22 or newer, or stop and tell the user
-npx -y orla-cli version # installs nothing permanent; prints the version
+npx -y orla-cli@0.5.13 version # installs nothing permanent; prints the version
 ```
 
-`npx -y orla-cli <command>` works for every command below. Where the examples
-say `orla`, read `npx -y orla-cli` if nothing is installed globally.
+`npx -y orla-cli@0.5.13 <command>` works for every command below. Where the examples
+say `orla`, read `npx -y orla-cli@0.5.13` if nothing is installed globally.
 
 Signing in needs a browser and a person:
 
@@ -208,7 +208,7 @@ budget of its own.
 Clients that only run stdio servers run this CLI as one:
 
 ```json
-{ "mcpServers": { "orla": { "command": "npx", "args": ["-y", "orla-cli", "mcp"] } } }
+{ "mcpServers": { "orla": { "command": "npx", "args": ["-y", "orla-cli@0.5.13", "mcp"] } } }
 ```
 
 The bridge signs in by itself when the machine has no session: it opens the

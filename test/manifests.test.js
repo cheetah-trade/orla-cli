@@ -240,3 +240,22 @@ test("Hermes asks a person before it calls any server this plugin declares", () 
   const unknown = Object.keys(trust).filter((name) => !declared.includes(name));
   if (unknown.length) throw new Error(`plugin.json sets Hermes trust for ${unknown.join(", ")}, not in mcp.json`);
 });
+
+test("the skill and the README run the CLI pinned to this release", () => {
+  // Hermes reviewed one commit and asked that `npx` not fetch npm `latest`: it
+  // runs as a shell command, outside the client's prompt for MCP tool calls.
+  const pkg = read("package.json");
+  for (const path of ["README.md", "skills/orla/SKILL.md"]) {
+    const text = readFileSync(join(ROOT, path), "utf8");
+    const runs = [
+      ...text.matchAll(/npx (?:-y )?orla-cli(@[\w.-]+)?(?![\w-])/g),
+      ...text.matchAll(/"orla-cli(@[\w.-]+)?"(?=, "mcp")/g),
+    ];
+    if (!runs.length) throw new Error(`${path} no longer runs the CLI through npx; update this test`);
+    for (const [run, pin] of runs) {
+      if (pin !== `@${pkg.version}`) {
+        throw new Error(`${path} runs ${run}; pin it to orla-cli@${pkg.version} (scripts/sync-plugin-version.mjs keeps it)`);
+      }
+    }
+  }
+});
