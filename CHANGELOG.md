@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Kimi plugin. `kimi.plugin.json` at the root makes the repository installable
+  in Kimi Code (`/plugins install https://github.com/cheetah-trade/orla-cli`)
+  and importable in Kimi Work: the personal door over HTTP and the five
+  skills, with no local command. It releases with the package version.
 - Card numbers sealed to this machine. On the agent door `orla_card_details`
   accepts a `device_key` (public P-256 JWK) and, where the issuer seals the
   card face, answers with a compact JWE (ECDH-ES, A256GCM) instead of the

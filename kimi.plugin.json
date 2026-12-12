@@ -1,0 +1,29 @@
+{
+  "name": "orla",
+  "version": "0.5.11",
+  "description": "Orla Finance is a back-office and payments automation platform. In Kimi this plugin keeps your Orla books over the personal connection, with five bookkeeping skills: read and record transactions, budgets and reports, send invoices after a preview. It cannot move money.",
+  "keywords": [
+    "bookkeeping",
+    "budgets",
+    "personal-finance",
+    "mcp"
+  ],
+  "author": {
+    "name": "Digital Flow Pte. Ltd."
+  },
+  "homepage": "https://orla.finance/en/mcp",
+  "license": "MIT",
+  "interface": {
+    "displayName": "Orla",
+    "shortDescription": "Finance back office",
+    "longDescription": "Orla Finance is a back-office and payments automation platform. In Kimi this plugin keeps your Orla books over the personal connection, with five bookkeeping skills: read and record transactions, budgets and reports, send invoices after a preview. It cannot move money.",
+    "developerName": "Digital Flow Pte. Ltd.",
+    "websiteURL": "https://orla.finance"
+  },
+  "skills": "./skills/",
+  "mcpServers": {
+    "orla": {
+      "url": "https://app.orla.finance/api/mcp/personal"
+    }
+  }
+}

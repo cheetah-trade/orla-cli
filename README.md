@@ -341,6 +341,24 @@ page names it as an unfamiliar client. Open Customize, then MCPs, and connect
 Orla: Orla's consent page opens in your browser, you pick the spaces Grok Build
 may see, and Allow. Nothing on this connection moves money.
 
+## As a Kimi plugin
+
+`kimi.plugin.json` makes this repository a Kimi plugin: the personal door over
+HTTP and the skills in `skills/`, with no local command. In Kimi Code:
+
+```
+/plugins install https://github.com/cheetah-trade/orla-cli
+/reload
+```
+
+In Kimi Work, give the repository link to Plugin Builder, then install Orla
+from the Personal tab of the plugin marketplace.
+
+Sign in with `/mcp-config login orla`: Orla's consent page opens in your
+browser, you pick the spaces Kimi may see, and Allow. Kimi registers itself on
+first sign-in, so the consent page names it as an unfamiliar client. Nothing on
+this connection moves money.
+
 ## As a Hermes Agent plugin
 
 `plugin.json`, `mcp.json` and `skills/` also make this repository a portable
