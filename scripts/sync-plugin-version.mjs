@@ -61,3 +61,20 @@ if (before.every((v) => v === version)) {
   writeFileSync(REGISTRY, JSON.stringify(entry, null, 2) + "\n");
   console.log(`registry entry ${before.join(", ")} -> ${version}`);
 }
+
+// The skill and the README tell an agent to run `npx -y orla-cli@<version>`.
+// Unpinned, npx fetches whatever npm `latest` is and runs it as a shell command,
+// outside the client's approval prompt for MCP tools; a directory that reviewed
+// one commit would then vouch for code it never read (Hermes catalog review,
+// 2026-12-11). The pin moves with each release, in the same commit and tag.
+const PINNED_TEXT = [join(ROOT, "README.md"), join(ROOT, "skills", "orla", "SKILL.md")];
+for (const path of PINNED_TEXT) {
+  const text = readFileSync(path, "utf8");
+  const next = text.replace(/orla-cli@\d+\.\d+\.\d+/g, `orla-cli@${version}`);
+  if (next === text) {
+    console.log(`${path.slice(ROOT.length + 1)} pins already at ${version}`);
+    continue;
+  }
+  writeFileSync(path, next);
+  console.log(`${path.slice(ROOT.length + 1)} pins -> ${version}`);
+}

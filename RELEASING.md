@@ -107,6 +107,9 @@ honest without anybody remembering them:
 - `npm version` runs `scripts/sync-plugin-version.mjs`, which carries the new
   version into `.claude-plugin/plugin.json`, `plugin.json`,
   `gemini-extension.json` and `server.json`, and stages them, so none lands a release behind.
+  It also moves the `orla-cli@<version>` pin in `README.md` and
+  `skills/orla/SKILL.md`, so an agent following the skill runs the release that
+  tag holds and not whatever npm `latest` is.
 - `test/skills.test.js` refuses either mismatch, and checks every tool and
   argument the skills name against `contracts/mcp-personal-tools.json`.
 

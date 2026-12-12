@@ -9,9 +9,9 @@ records your Orla books from a terminal or any MCP client, with a stdio bridge
 for clients that cannot speak HTTP. Signed in as you, it has no tool that pays.
 
 ```bash
-npx orla-cli login
-npx orla-cli tx list --from 2026-08-01
-npx orla-cli export --from 2026-01-01 > books.csv
+npx orla-cli@0.5.13 login
+npx orla-cli@0.5.13 tx list --from 2026-08-01
+npx orla-cli@0.5.13 export --from 2026-01-01 > books.csv
 ```
 
 No dependencies, no build step, no native module to compile. Node 22 or newer.
@@ -166,7 +166,7 @@ support of its own:
 ```json
 {
   "mcpServers": {
-    "orla": { "command": "npx", "args": ["-y", "orla-cli", "mcp"] }
+    "orla": { "command": "npx", "args": ["-y", "orla-cli@0.5.13", "mcp"] }
   }
 }
 ```
@@ -406,7 +406,7 @@ What to know before you install:
   error code and a technical sentence. This works on a read-only connection too.
   It is a tool call like any other, so by default Hermes asks you first.
 - The `orla` skill also describes this CLI. If the agent follows it, it runs
-  `npx -y orla-cli`, which downloads the package from npm and has a sign-in and
+  `npx -y orla-cli@0.5.13`, which downloads the package from npm and has a sign-in and
   session of its own ([Where the token lives](#where-the-token-lives)). That
   sign-in asks for read and write access, with no "Also allow changes" box, and
   the `untrusted` mark does not cover it, because the CLI runs as a shell
