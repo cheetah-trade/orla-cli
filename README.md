@@ -413,6 +413,25 @@ What to know before you install:
   command. Plain `orla login` cannot move money; `orla login --agent` opens a
   separate connection for an agent with its own budget.
 
+## As a Kiro MCP server
+
+[![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=orla&config=%7B%22url%22%3A%22https%3A%2F%2Fapp.orla.finance%2Fapi%2Fmcp%2Fpersonal%22%7D)
+
+The button opens Kiro with the personal door filled in. By hand, add this to
+`~/.kiro/settings/mcp.json` (or `.kiro/settings/mcp.json` in a workspace):
+
+```json
+{ "mcpServers": { "orla": { "url": "https://app.orla.finance/api/mcp/personal" } } }
+```
+
+Kiro registers itself with the door on first sign-in, so Orla's consent page
+names it as an unfamiliar client. You pick the spaces Kiro may see, and Allow.
+It only reads unless you tick "Also allow changes". Nothing on this connection
+moves money.
+
+The install link and the sign-in follow Kiro's documentation; they were not
+run in Kiro.
+
 ## Glama
 
 Orla is listed on [Glama](https://glama.ai/mcp/servers/cheetah-trade/orla-cli),
@@ -494,6 +513,12 @@ better failure, and it is still a failure for an agent expected to act.
 
 These numbers are one run on one day, not a benchmark. Re-run the command above
 and you will get your own.
+
+## Privacy and support
+
+- Privacy policy: https://www.orla.finance/en/privacy
+- Support: support@orla.finance, or https://www.orla.finance/en/contact
+- Security reports: see [SECURITY.md](SECURITY.md)
 
 ## License
 
