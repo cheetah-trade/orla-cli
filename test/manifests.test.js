@@ -192,6 +192,40 @@ test("the Cursor plugin is the same plugin, signs in as Cursor and ships the ski
   if (/plan|upgrade|pricing|subscription/i.test(cursor.description)) throw new Error("the Cursor card promotes a plan");
 });
 
+test("the Kimi plugin is the same plugin, on the personal door, with the skills", () => {
+  // Kimi Code and Kimi Work read `kimi.plugin.json` at the root
+  // (kimi.com/code/docs/en/kimi-code-cli/customization/plugins.html, read
+  // 2026-12-12). `name` is the plugin id, skill paths start with `./`, and an
+  // `mcpServers` entry with `url` and no `transport` is an HTTP server. Kimi
+  // registers itself as a public client on first sign-in, so the entry carries
+  // the address and nothing else.
+  const kimi = read("kimi.plugin.json");
+  const pkg = read("package.json");
+  if (kimi.name !== read(".claude-plugin/plugin.json").name) throw new Error(`the Kimi plugin is ${kimi.name}`);
+  if (kimi.version !== pkg.version) throw new Error(`the Kimi plugin is ${kimi.version}, package.json ${pkg.version}`);
+  const servers = Object.entries(kimi.mcpServers ?? {});
+  if (servers.length !== 1) throw new Error(`the Kimi plugin declares ${servers.length} servers, expected one`);
+  const [name, server] = servers[0];
+  if (name !== "orla") throw new Error(`the server is named ${name}`);
+  if (server.url !== PERSONAL_DOOR) throw new Error(`the Kimi plugin points at ${server.url}`);
+  const extra = Object.keys(server).filter((k) => k !== "url");
+  if (extra.length) throw new Error(`the Kimi plugin's server also sets ${extra.join(", ")}`);
+  if (kimi.skills !== "./skills/" || !existsSync(join(ROOT, "skills", "orla", "SKILL.md"))) {
+    throw new Error("the Kimi plugin does not ship the skills");
+  }
+  // Kimi reports these as diagnostics and ignores them; hooks and a system
+  // prompt would run or speak on every session, which this plugin does not do.
+  const unwanted = ["tools", "apps", "inject", "configFile", "hooks", "systemPrompt", "systemPromptPath", "sessionStart"];
+  const present = unwanted.filter((k) => k in kimi);
+  if (present.length) throw new Error(`the Kimi plugin sets ${present.join(", ")}`);
+  const shown = [kimi.description, kimi.interface?.displayName, kimi.interface?.shortDescription, kimi.interface?.longDescription];
+  for (const text of shown) {
+    if (!text) throw new Error("the Kimi plugin lacks a text its plugin panel shows");
+    if (/\b(plan|upgrade|pricing|subscription)\b/i.test(text)) throw new Error(`the Kimi card promotes a plan: ${text}`);
+    if (text.includes("\u2014")) throw new Error(`em dash in the Kimi text: ${text}`);
+  }
+});
+
 test("Hermes asks a person before it calls any server this plugin declares", () => {
   // Hermes Agent gives a plugin's MCP server full trust unless the manifest says
   // otherwise, and this door can change records and email clients. `untrusted`
