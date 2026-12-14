@@ -759,6 +759,16 @@
     },
     {
       "arguments": [
+        "days",
+        "space_id"
+      ],
+      "destructive": false,
+      "name": "orla_get_deal_pipeline",
+      "readOnly": true,
+      "required": []
+    },
+    {
+      "arguments": [
         "space_id"
       ],
       "destructive": false,
