@@ -1,4 +1,4 @@
-# Delivery of orla-cli (counted 2026-12-14 06:00 from Task Floor's run logs and linked pull requests; counts only)
+# Delivery of orla-cli (counted 2026-12-15 06:00 from Task Floor's run logs and linked pull requests; counts only)
 
 KPI 1: pull request wait to merge (open → merge). KPI 2: conversion to merge = merged / (merged + closed unmerged + reverted). Goal for nudges: zero (answers, permissions, «go on», status checks, restarts, stops for the owner). Outcomes: change failure = (reverted + hotfixes) / (merged + reverted); rework = finished work the owner sent back to verify or restart, or another task continued; time to restore = a reverted change's merge to its revert's.
 
@@ -17,7 +17,7 @@ KPI 1: pull request wait to merge (open → merge). KPI 2: conversion to merge =
 
 ## Pull requests Delivery sees
 
-Of the people's pull requests merged in the last 7 days (bots left out), 1 of 13 (8%) are linked to a task or a session (by a link in the conversation or by its claude/… or codex/… branch). Not seen: cheetah-trade/orla-cli#119, cheetah-trade/orla-cli#118, cheetah-trade/orla-cli#117, cheetah-trade/orla-cli#116, cheetah-trade/orla-cli#120, cheetah-trade/orla-cli#121, cheetah-trade/orla-cli#122, cheetah-trade/orla-cli#128, cheetah-trade/orla-cli#127, cheetah-trade/orla-cli#126.
+Of the people's pull requests merged in the last 7 days (bots left out), 1 of 10 (10%) are linked to a task or a session (by a link in the conversation or by its claude/… or codex/… branch). Not seen: cheetah-trade/orla-cli#120, cheetah-trade/orla-cli#121, cheetah-trade/orla-cli#122, cheetah-trade/orla-cli#128, cheetah-trade/orla-cli#127, cheetah-trade/orla-cli#126, cheetah-trade/orla-cli#125, cheetah-trade/orla-cli#124, cheetah-trade/orla-cli#129.
 
 ## Context compactions by model and effort
 
@@ -45,13 +45,10 @@ Work as a share of task time that was not «off» (owner: waits for the owner, i
 
 ## What hangs now
 
-- offline: «Anton MacBook Air Old» (member-1cf130e8): Anton MacBook Air Old silent since 14.12 03:56
 - offline: «Roman Dubina's Mac» (member-4c77dcbf): Roman Dubina's Mac silent since 13.10 19:51
-- offline: «Shamil B.'s Mac» (member-b3bb0125): Shamil B.'s Mac silent since 14.12 05:38
+- offline: «Shamil B.'s Mac» (member-b3bb0125): Shamil B.'s Mac silent since 15.12 05:49
 - offline: «Gera Skalski's Mac» (member-c20323c4): Gera Skalski's Mac silent since 22.10 16:09
 - offline: «Gera Skalski's Mac» (member-d7405858): Gera Skalski's Mac silent since 22.10 15:59
-- offline: «Anton MacBook Air» (member-e1dacae1): Anton MacBook Air silent since 14.12 05:44
-- offline: «Irina's Mac» (member-fd1d09bf): Irina's Mac silent since 14.12 05:56
 
 ## Quality by agent and model
 
@@ -69,15 +66,15 @@ Outcomes by how many other runs were going as a run started (last 30 days): on i
 
 | Load | Other runs | Runs | Failed | Stopped by you | Rating (n) | As is (n) | Claims contradicted (n) |
 |---|---|---|---|---|---|---|---|
-| Same subscription | 0 | 1903 | 3% | 0% | — | — | 4% (471) |
-| Same subscription | 1 | 707 | 4% | 0% | — | — | 5% (181) |
-| Same subscription | 2–3 | 423 | 3% | 0% | — | — | 1% (208) |
-| Same Mac | 0 | 1964 | 3% | 0% | — | — | 4% (476) |
-| Same Mac | 1 | 723 | 5% | 0% | — | — | 5% (192) |
+| Same subscription | 0 | 1984 | 3% | 0% | — | — | 4% (485) |
+| Same subscription | 1 | 746 | 4% | 0% | — | — | 6% (193) |
+| Same subscription | 2–3 | 425 | 3% | 0% | — | — | 1% (209) |
+| Same Mac | 0 | 2047 | 3% | 0% | — | — | 3% (494) |
+| Same Mac | 1 | 762 | 5% | 0% | — | — | 6% (201) |
 | Same Mac | 2–3 | 342 | 3% | 0% | — | — | 2% (191) |
 | Same Mac | 4–7 | 4 | 0% | 0% | — | — | 0% (1) |
-| Same agent | 0 | 748 | 2% | 0% | — | — | 3% (261) |
-| Same agent | 1 | 133 | 2% | 0% | — | — | 5% (40) |
+| Same agent | 0 | 773 | 2% | 0% | — | — | 3% (268) |
+| Same agent | 1 | 135 | 2% | 0% | — | — | 7% (41) |
 | Same agent | 2–3 | 69 | 0% | 0% | — | — | 4% (25) |
 | Same agent | 4–7 | 13 | 0% | 0% | — | — | 0% (4) |
 
