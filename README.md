@@ -2,6 +2,7 @@
 
 [![MCP Badge](https://lobehub.com/badge/mcp/cheetah-trade-orla-cli)](https://lobehub.com/mcp/cheetah-trade-orla-cli)
 [![Glama MCP server](https://glama.ai/mcp/servers/cheetah-trade/orla-cli/badges/score.svg)](https://glama.ai/mcp/servers/cheetah-trade/orla-cli)
+[![orla on AI Agents Listing](https://aiagentslisting.com/orla/badge.svg?claim=02e9ca556c026e703e715be607a4d5e1)](https://aiagentslisting.com/mcp/orla)
 
 [Orla Finance](https://www.orla.finance) is a back-office and payments automation
 platform. This repository is its command line and MCP connection: it reads and
