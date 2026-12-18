@@ -1,5 +1,7 @@
 # orla
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-cheetah-trade-orla-cli-ba2056ae/badge.svg)](https://www.tensorblock.co/mcp/servers/github-cheetah-trade-orla-cli-ba2056ae)
+
 [![MCP Badge](https://lobehub.com/badge/mcp/cheetah-trade-orla-cli)](https://lobehub.com/mcp/cheetah-trade-orla-cli)
 [![Glama MCP server](https://glama.ai/mcp/servers/cheetah-trade/orla-cli/badges/score.svg)](https://glama.ai/mcp/servers/cheetah-trade/orla-cli)
 [![orla on AI Agents Listing](https://aiagentslisting.com/orla/badge.svg?claim=02e9ca556c026e703e715be607a4d5e1)](https://aiagentslisting.com/mcp/orla)
