@@ -1,6 +1,6 @@
-# Pipeline of cheetah-trade/orla-cli, last 7 days (collected 2026-12-22 07:58)
+# Pipeline of cheetah-trade/orla-cli, last 7 days (collected 2026-12-22 14:06)
 
-Window (UTC): 2026-12-15 06:58:27 – 2026-12-22 06:58:27, every run listed.
+Window (UTC): 2026-12-15 13:06:55 – 2026-12-22 13:06:55, every run listed.
 
 ## CI by workflow
 
@@ -33,4 +33,4 @@ Not run yet: red only because a two-tier CI has not run its suites yet (light ti
 ## Pull requests
 
 - Merged, complete UTC days: 2 without bots (0 by bots left out); to merge, bots excluded: median 0.1 h, p90 0.1 h.
-- Open (not drafts): 5; oldest: #28 build(deps): bump actions/checkout from 4 to 7 (31.5 d); #31 build(deps-dev): bump typescript from 5.9.3 to 7.0.2 (31.4 d); #111 build(deps): bump actions/setup-node from 4 to 6 (17.3 d); #131 docs: add TensorBlock MCP Index badge (5.8 d); #134 build(deps-dev): bump @types/node from 22.20.1 to 26.6.12 (3.3 d).
+- Open (not drafts): 5; oldest: #28 build(deps): bump actions/checkout from 4 to 7 (31.7 d); #31 build(deps-dev): bump typescript from 5.9.3 to 7.0.2 (31.7 d); #111 build(deps): bump actions/setup-node from 4 to 6 (17.6 d); #131 docs: add TensorBlock MCP Index badge (6.0 d); #134 build(deps-dev): bump @types/node from 22.20.1 to 26.6.12 (3.6 d).
