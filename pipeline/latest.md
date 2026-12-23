@@ -1,6 +1,6 @@
-# Pipeline of cheetah-trade/orla-cli, last 7 days (collected 2026-12-23 09:49)
+# Pipeline of cheetah-trade/orla-cli, last 7 days (collected 2026-12-23 16:10)
 
-Window (UTC): 2026-12-16 08:49:59 – 2026-12-23 08:49:59, every run listed.
+Window (UTC): 2026-12-16 15:10:01 – 2026-12-23 15:10:01, every run listed.
 
 ## CI by workflow
 
@@ -8,17 +8,17 @@ Not run yet: red only because a two-tier CI has not run its suites yet (light ti
 
 | Workflow | Runs | Failed | Not run yet | Failure rate | Reruns | Median min | p90 min |
 |---|---|---|---|---|---|---|---|
-| ci | 5 | 0 | 0 | 0% | 0 | 0.8 | 0.8 |
-| dco | 4 | 1 | 0 | 25% | 0 | 0.3 | 0.5 |
+| ci | 3 | 0 | 0 | 0% | 0 | 0.8 | 0.8 |
+| dco | 2 | 0 | 0 | 0% | 0 | 0.4 | 0.5 |
 | Dependabot Updates | 2 | 0 | 0 | 0% | 0 | 0.7 | 0.8 |
 
 ## Where it fails (jobs of recent failed runs)
 
-- dco / signed-off: 1
+- No failed runs.
 
 ## Why runs fail (error lines of recent failed runs)
 
-- 1× # (ChatGPT card: lead to a first answer and link the ChatGPT page) has no Signed-off-by line
+- No error lines found.
 
 ## Tests that fail (recent failed runs)
 
@@ -33,4 +33,4 @@ Not run yet: red only because a two-tier CI has not run its suites yet (light ti
 ## Pull requests
 
 - Merged, complete UTC days: 1 without bots (0 by bots left out); to merge, bots excluded: median 0.1 h, p90 0.1 h.
-- Open (not drafts): 5; oldest: #28 build(deps): bump actions/checkout from 4 to 7 (32.5 d); #31 build(deps-dev): bump typescript from 5.9.3 to 7.0.2 (32.5 d); #111 build(deps): bump actions/setup-node from 4 to 6 (18.4 d); #131 docs: add TensorBlock MCP Index badge (6.9 d); #134 build(deps-dev): bump @types/node from 22.20.1 to 26.6.12 (4.4 d).
+- Open (not drafts): 5; oldest: #28 build(deps): bump actions/checkout from 4 to 7 (32.8 d); #31 build(deps-dev): bump typescript from 5.9.3 to 7.0.2 (32.8 d); #111 build(deps): bump actions/setup-node from 4 to 6 (18.6 d); #131 docs: add TensorBlock MCP Index badge (7.1 d); #134 build(deps-dev): bump @types/node from 22.20.1 to 26.6.12 (4.6 d).
