@@ -7,6 +7,7 @@ target:
 every: 1
 window: 7
 closes: 0
+zone: 
 ---
 2026-10-30 0.5 GitHub Actions and pull requests · Task Floor
 2026-10-31 0.5 GitHub Actions and pull requests · Task Floor
@@ -57,3 +58,4 @@ closes: 0
 2026-12-22 0.8 GitHub Actions and pull requests · Task Floor
 2026-12-23 0.8 GitHub Actions and pull requests · Task Floor
 2026-12-24 0.8 GitHub Actions and pull requests · Task Floor
+2026-12-25 0.7 GitHub Actions and pull requests · Task Floor
