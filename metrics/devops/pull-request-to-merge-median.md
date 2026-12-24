@@ -4,6 +4,9 @@ name: Pull request to merge, median
 unit: h
 better: down
 target: 
+every: 1
+window: 7
+closes: 0
 ---
 2026-10-30 0.1 GitHub Actions and pull requests · Task Floor
 2026-10-31 0.1 GitHub Actions and pull requests · Task Floor

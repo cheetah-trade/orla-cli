@@ -4,6 +4,9 @@ name: Open dependency alerts
 unit: 
 better: down
 target: 
+every: 1
+window: 0
+closes: 0
 ---
 2026-11-20 0 GitHub Actions and pull requests · Task Floor
 2026-11-21 0 GitHub Actions and pull requests · Task Floor

@@ -4,6 +4,9 @@ name: Merged pull requests per week
 unit: 
 better: up
 target: 
+every: 1
+window: 7
+closes: 0
 ---
 2026-10-30 1 GitHub Actions and pull requests · Task Floor
 2026-10-31 1 GitHub Actions and pull requests · Task Floor
