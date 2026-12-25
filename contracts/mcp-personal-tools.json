@@ -228,6 +228,23 @@
     },
     {
       "arguments": [
+        "amount",
+        "day",
+        "records",
+        "since",
+        "space_id",
+        "system",
+        "where"
+      ],
+      "destructive": false,
+      "name": "orla_compare_connected_system",
+      "readOnly": true,
+      "required": [
+        "system"
+      ]
+    },
+    {
+      "arguments": [
         "compare_to",
         "month",
         "space_id"
