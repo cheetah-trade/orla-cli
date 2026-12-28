@@ -1,6 +1,6 @@
-# Pipeline of cheetah-trade/orla-cli, last 7 days (collected 2026-12-28 17:08)
+# Pipeline of cheetah-trade/orla-cli, last 7 days (collected 2026-12-28 17:23)
 
-Window (UTC): 2026-12-21 16:08:39 – 2026-12-28 16:08:39, every run listed.
+Window (UTC): 2026-12-21 16:23:50 – 2026-12-28 16:23:50, every run listed.
 
 ## CI by workflow
 
