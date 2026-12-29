@@ -1,36 +1,53 @@
 # Orla Finance
 
-Ask Claude where your money went and what is due, and get answers from your own books in Orla. It suits company bookkeeping and personal finance, bank and crypto accounts included. Orla Finance is a back-office and payments automation platform, and this plugin brings its books into Claude.
+Bookkeeping and accounting work for companies and people whose money sits in banks, cards, cash and crypto. Orla Finance is a back-office and payments automation platform, and this plugin brings its books into Claude.
+
+Hand Claude a bank statement (PDF, photo or CSV). It shows the rows it would book, why any would not, and whether the printed balances add up, then books exactly those after your yes. Then ask what the month lacks: payments with no receipt, bills waiting, whether it is ready to close.
 
 ## Try asking
 
-- "Sort my uncategorized transactions, and show me each batch before saving."
-- "Give me this month's overview: spending, budget, bills due and anything unsorted."
 - "Import this bank statement, and book it only after I say yes."
-- "Do a bank reconciliation: compare this statement with my books before month-end close."
+- "Sort my uncategorized transactions, and show me each batch before saving."
+- "Give me this month's overview: spending, expenses against budget, bills due and anything unsorted."
 - "Show my accounts receivable: which invoices are overdue, and what does cash flow look like?"
+- "What is in accounts payable, and which bills are due this week?"
+- "Do a bank reconciliation before month-end close."
 - "Who owes whom for the shared expenses from our trip?"
 
-Four built-in skills handle sorting, a read-only month overview, statement import (PDF, photo or CSV) and shared expenses.
+Four skills come with the plugin: sorting transactions, a read-only month overview, statement import and shared expenses.
 
-## Ready-made recipes
+## What Claude can read
 
-Not sure what to ask? [Orla's recipes](https://orla.finance/en/recipes) are ready prompts and skills for one job each: who owes you, which bills to pay this week, how long the cash lasts, what is left before the month close. Copy a prompt, or install them all as the separate Orla Finance Recipes plugin. They work on a file you export, or on your books once Orla is connected.
-
-## What Claude can see
-
-Accounts, transactions, categories, budgets, goals, contacts, invoices, contracts, and supplier bills for accounts payable, flagged for new bank details or a likely duplicate. Financial reports include spending, cash flow and cash forecast, VAT, loans and trial balance. You can also ask about net worth.
+Accounts and last sync, transactions, categories, budgets, net worth, goals, contacts, contracts, invoices, supplier bills (flagged on new bank details or a likely duplicate), and Orla's financial reports: spending, cash flow and cash forecast, VAT, loans, trial balance.
 
 ## What Claude can record
 
-Use it as an expense tracker: add a transaction, split it, fix its category or attach receipts. It can help with budgeting by changing a budget's limit, add a savings goal, put a recurring payment on your calendar as a plan, file a supplier bill for you to accept, or mark a bill as paid when you already paid it from your bank. It drafts invoices. If you allow sending when you connect, it can also email an invoice or a reminder after showing you a preview. For accounting work, it can request the close of a ready month, which you confirm in Orla. Claude can take back a statement it imported within 7 days; rows you have since changed, linked to something or closed with the month stay. It can also delete transactions it recorded itself, after showing you the list.
+- **Day to day, as an expense tracker:** a transaction and fixes to its category, payee, note or tags; a split; a category rule; receipts and files on a transaction.
+- **Budgeting and plans:** a change to a budget's limit, a savings goal, a recurring payment on your calendar as a plan.
+- **Bills:** a supplier bill from a file, waiting for you to accept it; a bill you already paid from your bank, tied to its bank row.
+- **Invoices:** drafts to your contacts. Claude emails an invoice or a reminder as previewed, only if you ticked that on the consent screen.
+- **Month close:** reconciliation, and a request to close a ready month that you confirm in Orla.
 
-## Good to know
+An imported statement can be taken back out within 7 days, except rows you have changed or linked since, or closed with the month. Claude can also delete transactions it recorded itself, after showing you the list.
 
-Claude can correct a transaction's category, payee and note, but not its amount, date or account. It records up to 200 entries per space in any 24 hours, so a long statement may take more than one day. Statement files over 180 KB are imported in Orla itself. Month close, reconciliation, the cash forecast, routines and some reports are not on every Orla account.
+## Recipes: ready prompts and skills
+
+Not sure what to ask? [Orla's recipes](https://orla.finance/en/recipes) are ready prompts and skills, one job each. They read what you attach (an export, a statement, a contract, a bank's letter) and give you a list, a table or a draft to check. Copy a prompt, or install them all as the separate **Orla Finance Recipes** plugin.
+
+- **Bills, contracts and clients:** which bills are due this week and what can wait, a supplier's bill against the contract, a contract's renewal and last day to cancel, who owes you and who to remind.
+- **Your bank:** documents for a new business account, a draft reply to a bank's request for information, the first day after your account is frozen.
+- **The week and the month:** a Monday check, how long the cash lasts, what is still open before you close the month, a monthly investor update.
+- **Company rules:** who can start, approve and send payments, and a spending policy with limits by role.
+- **For accountants and bookkeepers:** a client's bank statement reconciled to their books, one letter asking for every missing document, a client's month you take over.
+
+Recipes give no legal, tax or investment advice.
 
 ## Get started
 
-Install the plugin, sign in to Orla in your browser or create an account there, and choose which spaces to share. Before you allow it, the consent screen lists what Claude will be able to read and record.
+Install the plugin, sign in to Orla in your browser or create an account there. On the consent screen you pick the spaces, company or personal finance, and whether card numbers, IBANs and wallet addresses show in full or masked (the default).
+
+## Good to know
+
+The amount, date and account of a transaction cannot be edited. Claude records up to 200 entries per space in any 24 hours, so a long statement may take more than one day, and statement files over 180 KB are imported in Orla itself. Month close, reconciliation, the cash forecast, routines and some reports are not on every Orla account.
 
 [How it works](https://orla.finance/en/mcp) · [Privacy](https://orla.finance/en/privacy) · support@orla.finance
