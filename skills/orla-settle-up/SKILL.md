@@ -119,7 +119,7 @@ orla_upload_document(
 )
 ```
 
-One file a call, base64-encoded, 180 KB at most through this connection;
+One file a call, base64-encoded, 1 MB at most through this connection;
 larger files are uploaded in Orla. A file on the shelf records no expense and
 creates no bill: the expense is still `orla_add_shared_expense`, confirmed
 with the rest of the batch. Each file counts as one entry against the space's

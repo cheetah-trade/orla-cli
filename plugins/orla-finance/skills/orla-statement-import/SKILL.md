@@ -52,7 +52,7 @@ orla_upload_document(
 
 `read_statement: true` asks Orla to read the file as a bank statement, once, from
 the space's AI allowance; the person's yes to handing the statement in covers it.
-One file per call, 180 KB at most. For a larger file, the person imports the statement in Orla; this connection cannot book it. The upload alone books nothing.
+One file per call, 1 MB at most. For a larger file, the person imports the statement in Orla; this connection cannot book it. The upload alone books nothing.
 
 ## 2. Preview: nothing is written
 

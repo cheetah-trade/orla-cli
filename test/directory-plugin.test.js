@@ -28,9 +28,14 @@ test("the directory plugin carries the same files as the repository", () => {
   }
 });
 
-test("the directory plugin is released with the package", () => {
+test("the directory plugin is never behind the package", () => {
+  // It may run ahead: the directory wants a new version for a listing change,
+  // and a listing change is no reason to publish the same code to npm again.
   const { version } = JSON.parse(text(ROOT, "package.json"));
-  if (manifest().version !== version) throw new Error(`the directory plugin is ${manifest().version}, package.json ${version}`);
+  const parts = (v) => v.split(".").map(Number);
+  const [a, b] = [parts(manifest().version), parts(version)];
+  const i = a.findIndex((n, k) => n !== b[k]);
+  if (i !== -1 && !(a[i] > b[i])) throw new Error(`the directory plugin is ${manifest().version}, package.json ${version}`);
 });
 
 test("the directory plugin runs nothing on the machine", () => {

@@ -1136,6 +1136,7 @@
     {
       "arguments": [
         "limit",
+        "only",
         "space_id"
       ],
       "destructive": false,

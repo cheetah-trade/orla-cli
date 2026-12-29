@@ -2,11 +2,34 @@
 
 Bookkeeping and accounting work for companies and people whose money sits in banks, cards, cash and crypto. Orla Finance is a back-office and payments automation platform, and this plugin brings its books into Claude.
 
-Hand Claude a bank statement (PDF, photo or CSV). It shows the rows it would book, why any would not, and whether the printed balances add up, then books exactly those after your yes. Then ask what the month lacks: payments with no receipt, bills waiting, whether it is ready to close.
+## Start here
+
+1. **Install the plugin and connect Orla.** In your browser, sign in or create an account. On the consent screen, choose which spaces to share, for company or personal finance.
+2. **Open a new chat and type: "What can Orla do for me?"** If your books are empty, Claude says what Orla does, asks who they are for (your own money, a company, a family, a trip or club, or clients you keep books for) and takes one step at a time.
+3. **Give Claude something to start with:** a bank statement (CSV, PDF or photo). Claude shows the rows it would book and why any would not. If the statement prints balances, it says whether they add up. Then it books exactly those rows after your yes. No statement? Tell Claude the last thing you paid for: what, how much, when and from which account.
+
+Claude records each thing only after your yes.
+
+### Bring your bank in
+
+You do this in Orla, in your browser, and then ask Claude about the money.
+
+- **Connect a bank you already have:** banks in the US, Canada and 15 EU countries.
+- **Open an account inside Orla:** US details (account and routing number), a European IBAN, or both, issued by Orla's account partner. It depends on your country: people living in the EU or the UK, for example, cannot open one yet.
+
+Card numbers, IBANs and wallet addresses are masked by default. You can show them in full only in spaces you own.
 
 ## Try asking
 
-- "Import this bank statement, and book it only after I say yes."
+Nothing in Orla yet:
+
+- "What can Orla do for me?"
+- "Here is my bank statement. Show me the rows before you book them, then tell me where the money went." (attach the file)
+- "I have no statement at hand. Help me add one account and record the last thing I paid for."
+
+Once your data is in Orla:
+
+- "What is missing this month: payments with no receipt, bills still waiting? Is it ready to close?"
 - "Sort my uncategorized transactions, and show me each batch before saving."
 - "Give me this month's overview: spending, expenses against budget, bills due and anything unsorted."
 - "Show my accounts receivable: which invoices are overdue, and what does cash flow look like?"
@@ -14,7 +37,7 @@ Hand Claude a bank statement (PDF, photo or CSV). It shows the rows it would boo
 - "Do a bank reconciliation before month-end close."
 - "Who owes whom for the shared expenses from our trip?"
 
-Four skills come with the plugin: sorting transactions, a read-only month overview, statement import and shared expenses.
+Five skills come with the plugin: getting started (`orla-start`), sorting transactions, a read-only month overview, statement import and shared expenses.
 
 ## What Claude can read
 
@@ -48,12 +71,8 @@ Not sure what to ask? [Orla's recipes](https://orla.finance/en/recipes) are read
 
 Recipes give no legal, tax or investment advice.
 
-## Get started
-
-Install the plugin, sign in to Orla in your browser or create an account there. On the consent screen you pick which spaces to share, for company or personal finance. Card numbers, IBANs and wallet addresses are masked by default; you can show them in full only in spaces you own.
-
 ## Good to know
 
-The amount, date and account of a transaction cannot be edited. Claude records up to 200 entries per space in any 24 hours, so a long statement may take more than one day, and statement files over 180 KB are imported in Orla itself. Month close, reconciliation, the cash forecast, routines and some reports are not on every Orla account.
+The amount, date and account of a transaction cannot be edited. Claude records up to 200 entries per space in any 24 hours, so a long statement may take more than one day, and statement files over 1 MB are imported in Orla itself. Month close, reconciliation, the cash forecast, routines and some reports are not on every Orla account.
 
 [How it works](https://orla.finance/en/mcp) · [Privacy](https://orla.finance/en/privacy) · support@orla.finance

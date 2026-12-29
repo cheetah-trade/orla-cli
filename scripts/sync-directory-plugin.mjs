@@ -4,7 +4,7 @@
  * The directory serves one folder of a repository and shows that folder's
  * README as the listing. This repository's root is a developer's package (a
  * CLI, a lockfile, setup notes for a dozen clients), so the directory gets a
- * folder of its own: the personal door, the four skills that need no terminal,
+ * folder of its own: the personal door, the five skills that need no terminal,
  * and a README written for the person who keeps the books. The directory does
  * not follow symbolic links, so the skills are copies; this script makes them
  * and `test/directory-plugin.test.js` fails when they drift.
@@ -17,7 +17,7 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const PLUGIN = join(ROOT, "plugins", "orla-finance");
 
 /** The `orla` skill stays out: it drives the CLI from a terminal. */
-export const SKILLS = ["orla-categorize", "orla-month-close", "orla-settle-up", "orla-statement-import"];
+export const SKILLS = ["orla-categorize", "orla-month-close", "orla-settle-up", "orla-start", "orla-statement-import"];
 
 /** Files copied as they are. The icon is not here: the directory keeps the first one it saw. */
 export const FILES = [".mcp.json", "LICENSE"];

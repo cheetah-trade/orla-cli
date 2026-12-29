@@ -2,6 +2,17 @@
 
 ## Unreleased
 
+- New skill `orla-start`, for the first minutes after connecting: what Orla can
+  do for this person, then one first step in the chat, a bank statement or an
+  account kept by hand. A statement goes in as rows when the app cannot hand
+  over the attached file, so nobody is sent away to upload it.
+- The plugin for the Claude directory (its own 0.5.14) opens with that first
+  step, says which banks connect in Orla, and carries the new skill. Its version
+  may now run ahead of the package, since the directory asks for a new one on
+  every release and the npm package did not change. The next package release has
+  to be above it.
+- Skills: a file through this connection is 1 MB at most, not 180 KB.
+
 ## 0.5.13
 
 - README, "As a Kimi plugin": the sign-in starts from a question about your
