@@ -1,6 +1,6 @@
 {
   "name": "orla-finance",
-  "description": "Bookkeeping in Claude: accounts payable, cash flow, month-end close and bank statement imports. Works with your books in Orla. Ready-made skills included, more prompt recipes on orla.finance. Sort transactions, check spending against budget, review bills, expenses and invoices, follow accounts receivable, reconcile a statement against your books and pull accounting reports. Company or personal finance, crypto included. Some features are not on every Orla account.",
+  "description": "Bookkeeping in Claude: accounts payable, cash flow, month-end close and bank statement imports. Works with your books in Orla. Skills included, more prompt recipes on orla.finance. Sort transactions, check spending against budget, review bills, expenses and invoices, follow accounts receivable, reconcile bank statements and pull accounting reports. Company or personal finance, crypto included. Some features are not on every Orla account.",
   "version": "0.5.13",
   "author": {
     "name": "Digital Flow Pte. Ltd."

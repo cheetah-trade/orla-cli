@@ -26,7 +26,7 @@ Four skills come with the plugin: sorting transactions, a read-only month overvi
 
 ## What Claude can record
 
-- **Setup:** your first account and bank statement, right in the chat.
+- **Setup:** an account you keep by hand and your first bank statement, right in the chat.
 - **Day to day, as an expense tracker:** a transaction and fixes to its category, payee, note or tags; many rows sorted at once after a preview; a split; a category rule; receipts and files on a transaction.
 - **Budgeting and plans:** a change to a budget's limit, a savings goal, a recurring payment on your calendar as a plan.
 - **Bills:** a supplier bill from a file, waiting for you to accept it; a bill you already paid from your bank, tied to its bank row.
@@ -38,7 +38,7 @@ An imported statement can be taken back out within 7 days, except rows you have 
 
 ## Recipes: ready prompts and skills
 
-Not sure what to ask? [Orla's recipes](https://orla.finance/en/recipes) are ready prompts and skills, one job each. They read what you attach (an export, a statement, a contract, a bank's letter) and give you a list, a table or a draft to check. Copy a prompt, or install them all as the separate **Orla Finance Recipes** plugin.
+Not sure what to ask? [Orla's recipes](https://orla.finance/en/recipes) are ready prompts and skills, one job each. They read what you attach (an export, a statement, a contract, a bank's letter) and give you a list, a table or a draft to check. With Orla connected, most of them can read your books instead. Copy a prompt, or install them all as the separate **Orla Finance Recipes** plugin.
 
 - **Bills, contracts and clients:** which bills are due this week and what can wait, a supplier's bill against the contract, a contract's renewal and last day to cancel, who owes you and who to remind.
 - **Your bank:** documents for a new business account, a draft reply to a bank's request for information, the first day after your account is frozen.
@@ -50,7 +50,7 @@ Recipes give no legal, tax or investment advice.
 
 ## Get started
 
-Install the plugin, sign in to Orla in your browser or create an account there. On the consent screen you pick the spaces, company or personal finance, and whether card numbers, IBANs and wallet addresses show in full or masked (the default).
+Install the plugin, sign in to Orla in your browser or create an account there. On the consent screen you pick which spaces to share, for company or personal finance. Card numbers, IBANs and wallet addresses are masked by default; you can show them in full only in spaces you own.
 
 ## Good to know
 
