@@ -1,0 +1,52 @@
+{
+  "name": "orla-finance",
+  "description": "Bookkeeping in Claude: accounts payable, cash flow, month-end close and bank statement imports. Works with your books in Orla. Skills included, more prompt recipes on orla.finance. Sort transactions, check spending against budget, review bills, expenses and invoices, follow accounts receivable, reconcile bank statements and pull accounting reports. For company or personal finance. Some features are not on every Orla account.",
+  "version": "0.5.13",
+  "author": {
+    "name": "Digital Flow Pte. Ltd."
+  },
+  "homepage": "https://orla.finance/en/mcp",
+  "privacyPolicyUrl": "https://orla.finance/en/privacy",
+  "repository": "https://github.com/cheetah-trade/orla-cli",
+  "license": "MIT",
+  "displayName": "Orla Finance",
+  "documentationUrl": "https://orla.finance/en/mcp",
+  "termsOfServiceUrl": "https://orla.finance/en/terms",
+  "classification": {
+    "object_acted_on": [
+      "finances",
+      "files-documents"
+    ],
+    "work_department": "finance",
+    "industry": "financial-services"
+  },
+  "keywords": [
+    "finance",
+    "accounting",
+    "bookkeeping",
+    "invoices",
+    "invoicing",
+    "bills",
+    "expenses",
+    "expense tracker",
+    "receipts",
+    "budget",
+    "budgeting",
+    "spending",
+    "cash flow",
+    "cash forecast",
+    "accounts payable",
+    "accounts receivable",
+    "bank statement",
+    "reconciliation",
+    "transactions",
+    "month-end close",
+    "financial reports",
+    "trial balance",
+    "vat",
+    "tax",
+    "net worth",
+    "money",
+    "personal finance"
+  ]
+}
