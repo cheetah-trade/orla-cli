@@ -9,5 +9,45 @@
   "privacyPolicyUrl": "https://orla.finance/en/privacy",
   "repository": "https://github.com/cheetah-trade/orla-cli",
   "license": "MIT",
-  "displayName": "Orla Finance"
+  "displayName": "Orla Finance",
+  "documentationUrl": "https://orla.finance/en/mcp",
+  "termsOfServiceUrl": "https://orla.finance/en/terms",
+  "classification": {
+    "object_acted_on": [
+      "finances",
+      "files-documents"
+    ],
+    "work_department": "finance",
+    "industry": "financial-services"
+  },
+  "keywords": [
+    "finance",
+    "accounting",
+    "bookkeeping",
+    "invoices",
+    "invoicing",
+    "bills",
+    "expenses",
+    "expense tracker",
+    "receipts",
+    "budget",
+    "budgeting",
+    "spending",
+    "cash flow",
+    "cash forecast",
+    "accounts payable",
+    "accounts receivable",
+    "bank statement",
+    "reconciliation",
+    "transactions",
+    "month-end close",
+    "financial reports",
+    "trial balance",
+    "vat",
+    "tax",
+    "net worth",
+    "money",
+    "personal finance",
+    "crypto"
+  ]
 }

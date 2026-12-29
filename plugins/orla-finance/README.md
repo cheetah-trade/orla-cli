@@ -18,14 +18,20 @@ Four skills come with the plugin: sorting transactions, a read-only month overvi
 
 ## What Claude can read
 
-Accounts and last sync, transactions, categories, budgets, net worth, goals, contacts, contracts, invoices, supplier bills (flagged on new bank details or a likely duplicate), and Orla's financial reports: spending, cash flow and cash forecast, VAT, loans, trial balance.
+- **Your books:** accounts and last sync, transactions, categories, budgets, goals, net worth, contacts, and expenses with no receipt.
+- **Money owed:** invoices and supplier bills by age, who is late and who to remind, income by client and how fast each one pays. Supplier bills are flagged on new bank details or a likely duplicate.
+- **Contracts:** terms, the next invoice, and what a contract has not billed yet.
+- **Financial reports:** spending, cash flow and cash forecast, VAT and tax readiness, loans, trial balance, and won HubSpot deals beside your invoices if you connected HubSpot.
+- **For your accountant:** links to the period's transactions, the journal for Xero or QuickBooks and the month's archive.
 
 ## What Claude can record
 
-- **Day to day, as an expense tracker:** a transaction and fixes to its category, payee, note or tags; a split; a category rule; receipts and files on a transaction.
+- **Setup:** your first account and bank statement, right in the chat.
+- **Day to day, as an expense tracker:** a transaction and fixes to its category, payee, note or tags; many rows sorted at once after a preview; a split; a category rule; receipts and files on a transaction.
 - **Budgeting and plans:** a change to a budget's limit, a savings goal, a recurring payment on your calendar as a plan.
 - **Bills:** a supplier bill from a file, waiting for you to accept it; a bill you already paid from your bank, tied to its bank row.
-- **Invoices:** drafts to your contacts. Claude emails an invoice or a reminder as previewed, only if you ticked that on the consent screen.
+- **Invoices:** drafts, recurring invoices and payment reminders. Claude emails a client only what you previewed or a schedule you approved, and only if you ticked that on the consent screen.
+- **Routines:** a question Orla answers on a schedule, by email or Telegram.
 - **Month close:** reconciliation, and a request to close a ready month that you confirm in Orla.
 
 An imported statement can be taken back out within 7 days, except rows you have changed or linked since, or closed with the month. Claude can also delete transactions it recorded itself, after showing you the list.
