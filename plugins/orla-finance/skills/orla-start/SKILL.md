@@ -61,8 +61,9 @@ the answer:
   app does not mean Orla has no books for it.
   - Orla keeps them already: create nothing. This connection reaches only the
     Orla account it was signed in to and the spaces ticked there. The person
-    connects Orla again from this app, signs in to the account that has those
-    books and ticks the space.
+    disconnects Orla in this app and connects it again, presses "I use Orla with
+    another email" on the page that asks to allow access, signs in to the account
+    that has those books and ticks the space.
   - They want a new space: that answer is the yes. A company also needs its `name`.
 
 ```
