@@ -208,7 +208,7 @@ flow by hand.
 | `orla-categorize` | Sorts out what is still uncategorized: a preview of each batch, your yes, then exactly that batch applied. |
 | `orla-month-close` | Closes a month from Orla's own reports: spend, budgets that broke, what is unsorted, bills due, what the space is worth, what waits for a signature. Reads only. |
 | `orla-settle-up` | Who owes whom: the settle-up plan in a shared space, or what a space owes and is owed from its reports and supplier bills; records shared expenses and keeps the receipts in Documents. |
-| `orla-start` | The first minutes after connecting: what Orla can do for you, then one first step in the chat, a bank statement or an account kept by hand. |
+| `orla-start` | The first minutes after connecting: what Orla is for, how it works and one first step: a bank connected in Orla, a bank statement in the chat, or an account kept by hand. |
 | `orla-statement-import` | Books a bank statement: the rows Orla read, your yes, then exactly those rows. When the entry limit leaves room for only part of it, the newest rows go first. |
 | `orla` | The CLI from a terminal: the exact commands, the JSON envelope and exit codes, and where paying stops. |
 
