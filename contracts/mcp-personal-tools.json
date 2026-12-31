@@ -1172,6 +1172,7 @@
     {
       "arguments": [
         "accept_balance_break",
+        "accept_elsewhere",
         "accept_holder",
         "account_id",
         "document_id",
@@ -1669,6 +1670,7 @@
     {
       "arguments": [
         "accept_balance_break",
+        "accept_elsewhere",
         "accept_holder",
         "account_id",
         "document_id",
