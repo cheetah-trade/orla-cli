@@ -11,6 +11,11 @@
   may now run ahead of the package, since the directory asks for a new one on
   every release and the npm package did not change. The next package release has
   to be above it.
+- `orla-start` now says what Orla is for, how it works and the one thing to do
+  next, in a few plain lines instead of a list of features. It offers a bank
+  connection and a bank statement together, and asks whether Orla already keeps
+  the books of a company or a family before it creates a space for them. The
+  directory plugin is 0.5.15.
 - Skills: a file through this connection is 1 MB at most, not 180 KB.
 
 ## 0.5.13
