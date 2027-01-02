@@ -10,14 +10,37 @@ Bookkeeping and accounting work for companies and people whose money sits in ban
 
 Claude records each thing only after your yes.
 
-### Bring your bank in
+### Connect your money
 
 You do this in Orla, in your browser, and then ask Claude about the money.
 
-- **Connect a bank you already have:** banks in the US, Canada and 15 EU countries.
-- **Open an account inside Orla:** US details (account and routing number), a European IBAN, or both, issued by Orla's account partner. It depends on your country: people living in the EU or the UK, for example, cannot open one yet.
+- **Connect a bank you already have:** banks in the United States, Canada, Austria, Denmark, Estonia, Finland, France, Germany, Ireland, Italy, Latvia, Lithuania, the Netherlands, Poland, Portugal, Spain and Sweden. Orla first checks that it is you. If you have no passkey yet, you create one there (Face ID, Touch ID or your phone) or add an authenticator app. Then a window opens where you find your bank and sign in. Orla never sees your bank password.
+- **Open an account in dollars or euros inside Orla:** US details (account and routing number), a European IBAN, or both, issued by Orla's account partner if it approves you. Money paid in arrives as USDC, a digital dollar, in a wallet you own, less the transfer and network fees. It depends on where you live or, for a company, where it is registered and who owns it. Right now it does not open for people living in the EU or the UK, or for addresses in New York, California or Connecticut. In the US you get dollars only. Some other countries are closed too: Orla tells you before any check starts.
+- **Connect crypto:** exchanges (Binance, Bybit, OKX, Kraken, Coinbase, Hyperliquid) and crypto wallets, by their public address or by connecting your wallet app (WalletConnect).
+- **Connect where you sell:** Stripe, Shopify, PayPal, Etsy, Gumroad, Lemon Squeezy, Bandcamp, YouTube, the App Store, Google Play and AdMob.
+- **Connect the rest of your work:** HubSpot, QuickBooks or Xero for a company, Gmail, and Telegram or Slack to ask Orla from there.
+- **Something else?** Tell Claude which service you need, and after your yes it sends the request to Orla's team. If you or a developer can write a script, "Any other system" in Connections gives a key for sending transactions in by API.
 
-Card numbers, IBANs and wallet addresses are masked by default. You can show them in full only in spaces you own.
+Which of these you see depends on the kind of space and the country. Ask Claude "What can I connect to Orla?" for your own list.
+
+### What you also get in Orla itself
+
+**For your own money**
+
+- Budgets, subscriptions and net worth across banks, exchanges and wallets.
+- A payment link for a set amount, when a friend owes you or you did a small job.
+- A permanent payment page of your own, orla.finance/@name, where anyone can enter an amount and pay you.
+- A savings goal others can chip in to, and a family space with shared costs.
+
+**For a company**
+
+- Payment links, and a payment page under your company's name for your site, emails and profiles.
+- Quotes your client accepts online, contracts that show what is not billed yet, and card payments on invoices once you connect Stripe.
+- Payout batches: one list of up to 200 payouts, typed in, imported from a CSV or built from supplier bills, and approved as a whole in Orla. If you pay from a bank account, Orla records the batch and you make the transfers in your bank.
+- Your team, each person with their own role, and your bookkeeper in the same books.
+- Stripe and Shopify for your sales and fees, and HubSpot, QuickBooks and Xero connected alongside your Orla books.
+
+Freelancing? Payment links, quotes, contracts and payout batches work in a personal space too. Contracts and card payments are not on every Orla account. What you see depends on the kind of space, your role in it and your country.
 
 ## Try asking
 
@@ -72,6 +95,8 @@ Not sure what to ask? [Orla's recipes](https://orla.finance/en/recipes) are read
 Recipes give no legal, tax or investment advice.
 
 ## Good to know
+
+Card numbers, IBANs and wallet addresses are masked by default. You can show them in full only in spaces you own.
 
 The amount, date and account of a transaction cannot be edited. Claude records up to 200 entries per space in any 24 hours, so a long statement may take more than one day, and statement files over 1 MB are imported in Orla itself. Month close, reconciliation, the cash forecast, routines and some reports are not on every Orla account.
 

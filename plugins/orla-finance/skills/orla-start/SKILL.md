@@ -1,6 +1,6 @@
 ---
 name: orla-start
-description: "Start with Orla: say what it can do for this person and take the first step with them in the chat. Use when someone has just connected Orla, asks what Orla can do or where to begin, wants to set up their books, or asks about their money while their books in Orla are still empty. Covers connecting a bank, a first bank statement, an account kept by hand and a first expense, one step at a time; nothing is booked before the person's yes."
+description: "Start with Orla: say what it can do for this person and take the first step with them in the chat. Use when someone has just connected Orla, asks what Orla can do or where to begin, wants to set up their books, or asks about their money while their books in Orla are still empty. Covers connecting a bank and the countries where it works, a first bank statement, an account in dollars or euros inside Orla, an account kept by hand and a first expense, one step at a time; nothing is booked before the person's yes."
 ---
 
 # Start with Orla
@@ -85,9 +85,24 @@ statement: nothing to connect, one file. Offer only those of the two that
 name a first invoice: offer it beside them. An account inside Orla or one kept by
 hand comes up only if they want none of these, or ask for it.
 
-**A bank connection.** It is made in Orla, in the browser: give the `open_in_orla`
-link of that way, and say to come back here afterwards and ask where the money
-went. If their bank is not in Orla's list, a statement brings the same history in.
+**A bank connection.** It is made in Orla, in the browser. Before you give the
+link, call `orla_list_connections(space_id, kind: "bank")`: the `how` of "Bank
+account" has the countries and the steps. Then tell them, in this order:
+
+1. every country where banks connect today, by name. They pick the country of the
+   bank, not of their company;
+2. the `open_in_orla` link of that way, and the button to press there, "Choose
+   your bank";
+3. when `how` mentions a passkey: Orla checks it is them before the bank's window.
+   With no passkey or two-factor code yet, they create a passkey (Face ID, Touch ID
+   or the phone) or add an authenticator app there. Say it before they go, or it
+   looks like a wrong turn;
+4. find the bank in the window that opens, sign in there and pick the accounts;
+5. come back here and say it is done. The first transactions can take a few
+   minutes, then you show where the money went.
+
+If their country or bank is not in the list, a statement brings the same history in.
+An older Orla gives no countries in `how`: say what it has and do not add any.
 If the way says `needs_paid_plan` or `plan_limit_reached`, say once that the plan
 has no room for another bank, give its `plans_in_orla` link when there is one, and
 go on with the statement. If the way has no link, offer the statement. Never ask
@@ -129,10 +144,20 @@ orla_preview_statement_import(space_id, document_id)
 orla_import_statement(space_id, document_id, account_id, preview_id, idempotency_key: "<one key per booking>")
 ```
 
-**An account inside Orla.** If they have no bank to connect, or ask for an
-account, Orla can open one with US details or a European IBAN. It is opened in
-Orla, in the browser, and not in every country. Ask `orla_product_guide` who can
-open one before you suggest it, and never promise that they will be approved.
+**An account in dollars or euros, inside Orla.** For someone with no bank to
+connect, or who asks for an account. The same `orla_list_connections` answer has
+`account_in_orla` when Orla offers them one. Tell them from it:
+
+- what they get: US details (routing and account number), a European IBAN, or both;
+- how: a check by Orla's account partner, on the partner's page. Money paid in
+  arrives as USDC, a digital dollar, in a wallet they own, less the transfer and
+  network fees;
+- where it does not open and which currency they get, from `where_it_opens`,
+  before you give the link.
+
+Then give its `open_in_orla` link. With no `account_in_orla` in the answer, ask
+`orla_product_guide` who can open one and do not suggest it yourself. Never
+promise that they will be approved.
 
 **No file and no bank.** Ask for the last thing they paid for: what it was, how
 much and in which currency, when, and from which account. Ask again for whatever
@@ -151,6 +176,35 @@ orla_book_transaction(
 
 The account, the currency, the amount, the payee and the date come from the
 person. Do not guess them, and do not invent an entry to have something to show.
+
+## What else connects, and what is done in Orla itself
+
+**"What can I connect?"** Call `orla_list_connections(space_id)` with nothing else.
+Its `at_a_glance` has one line for each kind: banks, crypto exchanges, crypto
+wallets, sales platforms such as Stripe, accounting systems and CRM, payouts,
+documents, chats. Name every line with its services as a list; do not stop at two
+or three examples. `not_connected_yet` is different: those services do not connect
+today, so name them last, apart, and say so. Those in `only_in_a_business_space`
+(HubSpot, QuickBooks, Xero) connect in a company's space, not in this one: say that.
+From `useful_for`, say which kinds matter for this person: their own money or a
+company. Then say the ways for a service that is not there:
+
+- `by_api`, when the answer has it: their own script or automation sends the rows in with a key;
+- `ask_the_team`: offer to send the request, and on their yes call
+  `orla_send_feedback` with `kind: "idea"` and the service's name. Promise no date.
+
+Keys, seed phrases and passwords are entered in Orla, never in this chat. An older
+Orla has no `at_a_glance`: go through its pages (`next_page`) and name what is there.
+
+**"What can Orla do?" in full.** Call `orla_find_tools` with no query. Name its areas,
+which are what you can do here, and then `only_in_orla`, which is what the person
+does in Orla's own app. Keep the two apart, so they know where to go for each.
+Say who each thing is useful for. Someone with their own money hears `for_everyone`
+and `for_yourself`; a company hears `for_everyone` and `for_a_company`; someone who
+has not said hears both, under two headings. Payment links and the permanent payment
+page are in both, for different reasons: give the one that fits. A company that pays
+many people also hears about Payout batches. An older Orla
+has no `only_in_orla`: name the areas and stop there.
 
 ## 4. Give the first answer
 
