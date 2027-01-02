@@ -570,9 +570,7 @@
       "destructive": false,
       "name": "orla_find_tools",
       "readOnly": true,
-      "required": [
-        "query"
-      ]
+      "required": []
     },
     {
       "arguments": [
