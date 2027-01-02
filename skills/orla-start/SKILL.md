@@ -184,8 +184,9 @@ wallets, sales platforms such as Stripe, accounting systems and CRM, payouts,
 documents, chats. Name every line with its services as a list; do not stop at two
 or three examples. `not_connected_yet` is different: those services do not connect
 today, so name them last, apart, and say so. Those in `only_in_a_business_space`
-(HubSpot, QuickBooks, Xero) connect in a company's space, not in this one: say that. Then say the ways for a service that
-is not there:
+(HubSpot, QuickBooks, Xero) connect in a company's space, not in this one: say that.
+From `useful_for`, say which kinds matter for this person: their own money or a
+company. Then say the ways for a service that is not there:
 
 - `by_api`, when the answer has it: their own script or automation sends the rows in with a key;
 - `ask_the_team`: offer to send the request, and on their yes call
@@ -196,8 +197,13 @@ Orla has no `at_a_glance`: go through its pages (`next_page`) and name what is t
 
 **"What can Orla do?" in full.** Call `orla_find_tools` with no query. Name its areas,
 which are what you can do here, and then `only_in_orla`, which is what the person
-does in Orla's own app. Keep the two apart, so they know where to go for each. An
-older Orla has no `only_in_orla`: name the areas and stop there.
+does in Orla's own app. Keep the two apart, so they know where to go for each.
+Say who each thing is useful for. Someone with their own money hears `for_everyone`
+and `for_yourself`; a company hears `for_everyone` and `for_a_company`; someone who
+has not said hears both, under two headings. Payment links and the permanent payment
+page are in both, for different reasons: give the one that fits. A company that pays
+many people also hears about Payout batches. An older Orla
+has no `only_in_orla`: name the areas and stop there.
 
 ## 4. Give the first answer
 

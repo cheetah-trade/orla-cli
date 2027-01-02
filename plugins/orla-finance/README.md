@@ -23,9 +23,24 @@ You do this in Orla, in your browser, and then ask Claude about the money.
 
 Which of these you see depends on the kind of space and the country. Ask Claude "What can I connect to Orla?" for your own list.
 
-In Orla itself you also create budgets, send quotes, invite your team, set up automations and use the iPhone app.
+### What you also get in Orla itself
 
-Card numbers, IBANs and wallet addresses are masked by default. You can show them in full only in spaces you own.
+**For your own money**
+
+- Budgets, subscriptions and net worth across banks, exchanges and wallets.
+- A payment link for a set amount, when a friend owes you or you did a small job.
+- A permanent payment page of your own, orla.finance/@name, where anyone can enter an amount and pay you.
+- A savings goal others can chip in to, and a family space with shared costs.
+
+**For a company**
+
+- Payment links, and a payment page under your company's name for your site, emails and profiles.
+- Quotes your client accepts online, contracts that show what is not billed yet, and card payments on invoices once you connect Stripe.
+- Payout batches: one list of up to 200 payouts, typed in, imported from a CSV or built from supplier bills, and approved as a whole in Orla. If you pay from a bank account, Orla records the batch and you make the transfers in your bank.
+- Your team, each person with their own role, and your bookkeeper in the same books.
+- Stripe and Shopify for your sales and fees, and HubSpot, QuickBooks and Xero connected alongside your Orla books.
+
+Freelancing? Payment links, quotes, contracts and payout batches work in a personal space too. Contracts and card payments are not on every Orla account. What you see depends on the kind of space, your role in it and your country.
 
 ## Try asking
 
@@ -80,6 +95,8 @@ Not sure what to ask? [Orla's recipes](https://orla.finance/en/recipes) are read
 Recipes give no legal, tax or investment advice.
 
 ## Good to know
+
+Card numbers, IBANs and wallet addresses are masked by default. You can show them in full only in spaces you own.
 
 The amount, date and account of a transaction cannot be edited. Claude records up to 200 entries per space in any 24 hours, so a long statement may take more than one day, and statement files over 1 MB are imported in Orla itself. Month close, reconciliation, the cash forecast, routines and some reports are not on every Orla account.
 

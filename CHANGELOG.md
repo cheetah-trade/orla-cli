@@ -22,8 +22,9 @@
   what an account in dollars or euros inside Orla is, and where it does not open.
   Asked what connects, it lists every kind of service, the key for sending
   rows from a system of your own, and how to ask the team for a missing one. Asked
-  what Orla does, it also names what is done in Orla's own app. The directory
-  plugin is 0.5.16.
+  what Orla does, it also names what is done in Orla's own app, apart for a person's
+  own money and for a company, payment links and the payment page included. The
+  directory plugin is 0.5.16.
 
 ## 0.5.13
 
