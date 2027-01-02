@@ -150,7 +150,8 @@ connect, or who asks for an account. The same `orla_list_connections` answer has
 
 - what they get: US details (routing and account number), a European IBAN, or both;
 - how: a check by Orla's account partner, on the partner's page. Money paid in
-  arrives as USDC, a digital dollar, in a wallet they own;
+  arrives as USDC, a digital dollar, in a wallet they own, less the transfer and
+  network fees;
 - where it does not open and which currency they get, from `where_it_opens`,
   before you give the link.
 
