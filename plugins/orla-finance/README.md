@@ -10,12 +10,20 @@ Bookkeeping and accounting work for companies and people whose money sits in ban
 
 Claude records each thing only after your yes.
 
-### Bring your bank in
+### Connect your money
 
 You do this in Orla, in your browser, and then ask Claude about the money.
 
-- **Connect a bank you already have:** banks in the US, Canada and 15 EU countries.
-- **Open an account inside Orla:** US details (account and routing number), a European IBAN, or both, issued by Orla's account partner. It depends on your country: people living in the EU or the UK, for example, cannot open one yet.
+- **Connect a bank you already have:** banks in the United States, Canada, Austria, Denmark, Estonia, Finland, France, Germany, Ireland, Italy, Latvia, Lithuania, the Netherlands, Poland, Portugal, Spain and Sweden. Orla first checks that it is you. If you have no passkey yet, you create one there (Face ID, Touch ID or your phone) or add an authenticator app. Then a window opens where you find your bank and sign in. Orla never sees your bank password.
+- **Open an account in dollars or euros inside Orla:** US details (account and routing number), a European IBAN, or both, issued by Orla's account partner if it approves you. Money paid in arrives as USDC, a digital dollar, in a wallet you own. It depends on where you live or, for a company, where it is registered and who owns it. Right now it does not open for people living in the EU or the UK, or for addresses in New York, California or Connecticut. In the US you get dollars only. Some other countries are closed too: Orla tells you before any check starts.
+- **Connect crypto:** exchanges (Binance, Bybit, OKX, Kraken, Coinbase, Hyperliquid) and crypto wallets, by their public address or by connecting your wallet app (WalletConnect).
+- **Connect where you sell:** Stripe, Shopify, PayPal, Etsy, Gumroad, Lemon Squeezy, Bandcamp, YouTube, the App Store, Google Play and AdMob.
+- **Connect the rest of your work:** HubSpot, QuickBooks or Xero for a company, Gmail, and Telegram or Slack to ask Orla from there.
+- **Something else?** Tell Claude which service you need, and after your yes it sends the request to Orla's team. If you or a developer can write a script, "Any other system" in Connections gives a key for sending transactions in by API.
+
+Which of these you see depends on the kind of space and the country. Ask Claude "What can I connect to Orla?" for your own list.
+
+In Orla itself you also create budgets, send quotes, invite your team, set up automations and use the iPhone app.
 
 Card numbers, IBANs and wallet addresses are masked by default. You can show them in full only in spaces you own.
 

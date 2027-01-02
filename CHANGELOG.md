@@ -17,6 +17,13 @@
   the books of a company or a family before it creates a space for them. The
   directory plugin is 0.5.15.
 - Skills: a file through this connection is 1 MB at most, not 180 KB.
+- `orla-start` names every country where a bank connects, and every step on the
+  way, including the passkey Orla asks for before the bank's window. It also says
+  what an account in dollars or euros inside Orla is, and where it does not open.
+  Asked what connects, it lists every kind of service, the key for sending
+  rows from a system of your own, and how to ask the team for a missing one. Asked
+  what Orla does, it also names what is done in Orla's own app. The directory
+  plugin is 0.5.16.
 
 ## 0.5.13
 
