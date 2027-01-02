@@ -183,7 +183,8 @@ Its `at_a_glance` has one line for each kind: banks, crypto exchanges, crypto
 wallets, sales platforms such as Stripe, accounting systems and CRM, payouts,
 documents, chats. Name every line with its services as a list; do not stop at two
 or three examples. `not_connected_yet` is different: those services do not connect
-today, so name them last, apart, and say so. Then say the ways for a service that
+today, so name them last, apart, and say so. Those in `only_in_a_business_space`
+(HubSpot, QuickBooks, Xero) connect in a company's space, not in this one: say that. Then say the ways for a service that
 is not there:
 
 - `by_api`, when the answer has it: their own script or automation sends the rows in with a key;
